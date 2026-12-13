@@ -67,10 +67,21 @@ const ALIASES: Alias[] = [
   { pattern: /\bsweden\b/i, coverage: { country: "SE" } },
   { pattern: /\bireland\b/i, coverage: { country: "IE" } },
   { pattern: /\bitaly\b/i, coverage: { country: "IT" } },
+  { pattern: /\bdublin\b/i, coverage: { country: "IE" } },
+  { pattern: /\b(manchester|birmingham|leeds|bristol|liverpool|sheffield|newcastle)\b/i, coverage: { country: "GB" } },
+  { pattern: /\b(glasgow|edinburgh)\b/i, coverage: { country: "GB", region: "Scotland" } },
+  { pattern: /\b(houston|dallas|austin|san antonio)\b/i, coverage: { country: "US", region: "Texas" } },
+  { pattern: /\b(los angeles|san francisco|san diego)\b/i, coverage: { country: "US", region: "California" } },
+  { pattern: /\b(chicago)\b/i, coverage: { country: "US", region: "Illinois" } },
+  { pattern: /\b(berlin|munich|hamburg|cologne)\b/i, coverage: { country: "DE" } },
+  { pattern: /\b(paris|lyon|marseille)\b/i, coverage: { country: "FR" } },
+  { pattern: /\bmadrid|barcelona\b/i, coverage: { country: "ES" } },
+  { pattern: /\bamsterdam|rotterdam\b/i, coverage: { country: "NL" } },
+  { pattern: /\b(rome|milan)\b/i, coverage: { country: "IT" } },
 ];
 
 const COUNTRY_NAMES: Array<[string, string]> = [
-  ["lithuania|lietuva", "LT"], ["latvia", "LV"], ["estonia", "EE"], ["poland", "PL"],
+  ["lithuania|lietuva|lietuvoje|vilnius|vilniuje|vilniaus|kaunas|kaune|klaipeda|klaipedoje|siauliai", "LT"], ["latvia|riga", "LV"], ["estonia|tallinn", "EE"], ["poland|warsaw|krakow", "PL"],
   ["czech republic|czechia|czech", "CZ"], ["slovakia", "SK"], ["slovenia", "SI"], ["croatia", "HR"],
   ["romania", "RO"], ["bulgaria", "BG"], ["hungary", "HU"], ["greece", "GR"], ["portugal", "PT"],
   ["austria", "AT"], ["belgium", "BE"], ["denmark", "DK"], ["finland", "FI"], ["norway", "NO"],
@@ -151,7 +162,76 @@ function stripPlaces(text: string): string {
   return out.replace(CODE_RE, (code) => (SAFE_CODES.has(code) ? " " : code));
 }
 
-export function parseProfile(text: string): ParsedProfile {
+const PLACE_WORDS = [
+  "australia", "queensland", "california", "florida", "illinois", "arizona", "germany", "france", "netherlands",
+  "spain", "sweden", "ireland", "italy", "scotland", "england", "wales", "london", "britain", "kingdom",
+];
+let vocabulary: string[] | null = null;
+
+function vocab(): string[] {
+  if (vocabulary) return vocabulary;
+  const words = new Set<string>(PLACE_WORDS);
+  for (const trade of TRADES) {
+    for (const entry of [...trade.phrases, ...trade.keywords]) {
+      for (const word of entry.toLowerCase().split(/[^a-z]+/)) if (word.length >= 6) words.add(word);
+    }
+  }
+  for (const [names] of COUNTRY_NAMES) {
+    for (const name of names.split("|")) if (/^[a-z]{6,}$/.test(name)) words.add(name);
+  }
+  vocabulary = [...words];
+  return vocabulary;
+}
+
+function distance(a: string, b: string, max: number): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = row;
+  }
+  return prev[b.length];
+}
+
+/** Fixes one-letter typos in words that are close to a known trade, keyword or place ("constrution" to "construction"). */
+export function fixTypos(text: string): string {
+  const known = vocab();
+  return text.replace(/[A-Za-z]{6,}/g, (word) => {
+    const lower = word.toLowerCase();
+    if (known.includes(lower)) return word;
+    const max = lower.length >= 9 ? 2 : 1;
+    let best = "";
+    let bestDistance = max + 1;
+    for (const candidate of known) {
+      const gap = distance(lower, candidate, max);
+      if (gap < bestDistance) {
+        best = candidate;
+        bestDistance = gap;
+      }
+    }
+    return best && bestDistance <= max ? best : word;
+  });
+}
+
+const SMALL_TALK = /^(hi|hello|hey|hiya|yo|sveiki|labas|thanks|thank you|thx|ty|ok|okay|k|cool|great|nice|good|got it|sure|yes|no|yep|nope|lol)\W*$/i;
+
+/** Greetings, thanks and messages with no letters at all (emoji, punctuation). They carry no search. */
+export function isSmallTalk(text: string): boolean {
+  const trimmed = text.trim();
+  return SMALL_TALK.test(trimmed) || !/[\p{L}\p{N}]/u.test(trimmed);
+}
+
+const FOREIGN = new Set(["valymo paslaugos", "valymo", "valymas", "reinigung", "nettoyage", "svetainės", "svetainių", "svetainė", "tinklalapis", "statybos darbai", "statybos", "statyba", "apsaugos paslaugos", "apsauga", "sicherheitsdienst"]);
+
+function escapeRegex(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, (ch) => "\\" + ch);
+}
+
+export function parseProfile(rawText: string): ParsedProfile {
+  const text = fixTypos(rawText);
   const coverage = extractCoverage(text);
   const keywords: string[] = [];
   const cpv: string[] = [];
@@ -160,10 +240,15 @@ export function parseProfile(text: string): ParsedProfile {
   const phrases = TRADES.flatMap((trade) => trade.phrases.map((phrase) => ({ phrase, trade })));
   phrases.sort((a, b) => b.phrase.length - a.phrase.length);
   const consumed = new Set<string>();
+  let foreign = false;
+  let rest = text;
   for (const { phrase, trade } of phrases) {
-    if (!hasPhrase(text, phrase)) continue;
+    if (!hasPhrase(rest, phrase)) continue;
+    // A longer phrase uses its words up, so "IT consultancy" is not also "consultancy".
+    rest = rest.split(new RegExp(escapeRegex(phrase), "ig")).join(" ");
     if (consumed.has(trade.id)) continue;
     consumed.add(trade.id);
+    if (!/^[a-z -]+$/.test(phrase) || FOREIGN.has(phrase)) foreign = true;
     nouns.push(trade.noun.toLowerCase());
     for (const keyword of trade.keywords) keywords.push(keyword);
     cpv.push(...trade.cpv);
@@ -180,10 +265,10 @@ export function parseProfile(text: string): ParsedProfile {
   const words = stripPlaces(text)
     .replace(/[^A-Za-z0-9\s]/g, " ")
     .split(/\s+/)
-    .filter((word) => word && !FUNCTION_WORDS.has(word.toLowerCase()) && !STOPWORDS.has(word.toLowerCase()));
+    .filter((word) => word && !FUNCTION_WORDS.has(word.toLowerCase()));
   const ownPhrase = words.join(" ").toLowerCase();
   const summary = tidySummary(
-    nouns.length === 1 && words.length >= 1 && words.length <= 4
+    nouns.length === 1 && !foreign && words.length >= 1 && words.length <= 4
       ? ownPhrase
       : nouns.length
         ? nouns.join(" and ")
@@ -222,25 +307,127 @@ function covers(tender: Tender, coverage: Coverage): boolean {
   return region === "nationwide" || region === coverage.region.toLowerCase();
 }
 
-export function scoreTender(tender: Tender, profile: Pick<Profile, "keywords" | "cpv" | "naics" | "coverage">): number {
-  let score = 0;
-  const title = tender.title;
-  const body = `${tender.description} ${tender.keywords.join(" ")} ${tender.buyer}`;
+function cpvPrefix(code: string): string {
+  return code.replace(/0+$/, "");
+}
+
+export interface ScoreParts {
+  /** Evidence the notice is about the trade: keyword in title or description, a narrow CPV code, a NAICS code. */
+  relevance: number;
+  /** Extras that only break ties: broad CPV families, taxonomy labels, an exact region. Never qualify on their own. */
+  bonus: number;
+  /** A profile keyword appears in the title itself. */
+  titleHit: boolean;
+}
+
+type ProfileSignals = Pick<Profile, "keywords" | "cpv" | "naics" | "coverage">;
+
+export function scoreParts(tender: Tender, profile: ProfileSignals): ScoreParts {
+  let relevance = 0;
+  let bonus = 0;
+  let titleHit = false;
+  const labels = tender.keywords.join(" ");
   for (const keyword of profile.keywords) {
-    if (wordHit(title, keyword)) score += 5;
-    else if (wordHit(body, keyword)) score += 2;
+    if (wordHit(tender.title, keyword)) {
+      relevance += 5;
+      titleHit = true;
+    } else if (keyword.length > 3 && wordHit(tender.description, keyword)) relevance += 2;
+    else if (keyword.length > 3 && wordHit(labels, keyword)) bonus += 1;
   }
   for (const code of profile.cpv) {
-    if (tender.cpv.some((item) => item.startsWith(code.slice(0, 5)) || code.startsWith(item.slice(0, 5)))) score += 6;
+    const prefix = cpvPrefix(code);
+    if (!prefix || !tender.cpv.some((item) => item.startsWith(prefix))) continue;
+    if (prefix.length >= 5) {
+      relevance += 6;
+      titleHit = true;
+    }
+    else bonus += 1;
   }
   for (const code of profile.naics) {
-    if (tender.naics.includes(code)) score += 6;
+    if (tender.naics.includes(code)) {
+      relevance += 6;
+      titleHit = true;
+    }
   }
-  const exact = profile.coverage.some(
-    (item) => item.region && tender.region.toLowerCase() === item.region.toLowerCase()
+  const exact = profile.coverage.some((item) => item.region && tender.region.toLowerCase() === item.region.toLowerCase());
+  if (exact) bonus += 3;
+  const named = profile.coverage.some(
+    (item) => item.region && wordHit(`${tender.title} ${tender.buyer} ${tender.description}`, item.region)
   );
-  if (exact) score += 3;
-  return score;
+  if (named) bonus += 8;
+  return { relevance, bonus, titleHit };
+}
+
+export function scoreTender(tender: Tender, profile: ProfileSignals): number {
+  const parts = scoreParts(tender, profile);
+  return parts.relevance > 0 ? parts.relevance + parts.bonus : 0;
+}
+
+export function isTitleMatch(tender: Tender, profile: ProfileSignals): boolean {
+  return scoreParts(tender, profile).titleHit;
+}
+
+function normalize(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
+}
+
+function titleTokens(value: string): Set<string> {
+  return new Set(normalize(value).split(" ").filter((word) => word.length > 2));
+}
+
+function similarity(a: Set<string>, b: Set<string>): number {
+  if (!a.size || !b.size) return 0;
+  let shared = 0;
+  for (const word of a) if (b.has(word)) shared += 1;
+  return shared / (a.size + b.size - shared);
+}
+
+/**
+ * The same notice published more than once. Merged when the title is identical and long enough to be specific,
+ * or when the buyer is the same and the title is nearly identical. Keeps the newest notice, then the earlier deadline.
+ */
+export function dedupeTenders(list: Tender[]): Tender[] {
+  const out: Tender[] = [];
+  const tokens: Array<Set<string>> = [];
+  const byTitle = new Map<string, number>();
+  const byBuyer = new Map<string, number[]>();
+  for (const tender of list) {
+    const title = normalize(tender.title).slice(0, 120);
+    const buyer = normalize(tender.buyer).slice(0, 40);
+    const own = titleTokens(tender.title);
+    let at = byTitle.get(`${title}|${buyer}`);
+    if (at === undefined && title.length >= 45) at = byTitle.get(`${title}|*`);
+    if (at === undefined) {
+      for (const index of byBuyer.get(buyer) || []) {
+        if (similarity(own, tokens[index]) >= 0.85) {
+          at = index;
+          break;
+        }
+      }
+    }
+    if (at === undefined) {
+      const index = out.length;
+      out.push(tender);
+      tokens.push(own);
+      byTitle.set(`${title}|${buyer}`, index);
+      if (title.length >= 45) byTitle.set(`${title}|*`, index);
+      byBuyer.set(buyer, [...(byBuyer.get(buyer) || []), index]);
+      continue;
+    }
+    const kept = out[at];
+    const newer = tender.publishedAt > kept.publishedAt || (tender.publishedAt === kept.publishedAt && tender.deadline < kept.deadline);
+    if (newer) out[at] = tender;
+  }
+  return out;
+}
+
+/** Whether the data holds any tender at all for these places. Tells "nothing matched" from "we don't cover that". */
+export function hasCoverage(tenders: Tender[], coverage: Coverage[]): boolean {
+  return coverage.length === 0 || tenders.some((tender) => coverage.some((item) => covers(tender, item)));
 }
 
 export interface RankOptions {
@@ -250,11 +437,7 @@ export interface RankOptions {
   publishedAfter?: string | null;
 }
 
-export function rankTenders(
-  tenders: Tender[],
-  profile: Pick<Profile, "keywords" | "cpv" | "naics" | "coverage">,
-  options: RankOptions
-): Tender[] {
+export function rankTenders(tenders: Tender[], profile: ProfileSignals, options: RankOptions): Tender[] {
   const exclude = new Set(options.excludeIds || []);
   const ranked = tenders
     .filter((tender) => tender.status === "open" && tender.deadline >= options.asOf)
@@ -267,8 +450,9 @@ export function rankTenders(
       if (b.score !== a.score) return b.score - a.score;
       if (a.tender.deadline !== b.tender.deadline) return a.tender.deadline < b.tender.deadline ? -1 : 1;
       return (b.tender.valueAmount || 0) - (a.tender.valueAmount || 0);
-    });
-  return ranked.slice(0, options.limit).map((row) => row.tender);
+    })
+    .map((row) => row.tender);
+  return dedupeTenders(ranked.slice(0, Math.max(options.limit * 5, 150))).slice(0, options.limit);
 }
 
 const NAME_BY_CODE: Record<string, string> = Object.fromEntries(

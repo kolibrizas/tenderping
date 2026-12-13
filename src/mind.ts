@@ -81,7 +81,11 @@ function parseIntent(text: string): ModelIntent | null {
 }
 
 const SYSTEM =
-  "JSON only. keys: trade, keywords, cpv, naics, coverage[{country,region}], reply. trade is the work in 1-4 words, keep acronyms uppercase (IT, HVAC). Put a place in coverage, never in trade or keywords. 'Roof repair Poland' -> trade 'roof repair', coverage [{country:'PL'}]. country is US, GB, AU, EU, or the ISO code. reply under 140 chars, no URLs, no prices.";
+  "JSON only. keys: trade, keywords, cpv, naics, coverage[{country,region}], reply. Use only what the user wrote. " +
+  "trade: the kind of work they do or want tenders for, 1-4 English words, acronyms uppercase (IT, HVAC); null if the text names no kind of work (greeting, thanks, gibberish, emoji). " +
+  "keywords: English words for the work only, translated if the text is not English. Never put a place name or a greeting in keywords. " +
+  "coverage: only places the user names, as ISO country codes (US, GB, AU, EU, LT, DE) with an optional region; [] if none. Never guess a place. " +
+  "reply: empty string.";
 
 /**
  * One Nebius call on the hot path: intent extraction and the reply sentence together.
@@ -121,18 +125,18 @@ const ASK_SYSTEM =
   "show_current: the user asks about the matches already sent (what are these, which ones, list them, details). " +
   "show_more: the user wants further, older, earlier or other matches. " +
   "answer: anything else. " +
-  "text: one or two plain sentences, under 200 characters, no URLs, no tender titles, no counts you were not given. " +
+  "text: one or two plain sentences, under 250 characters, no URLs. For an answer, use only the CURRENT MATCHES facts and refer to a match by its number. Say you don't know rather than guess. " +
   "I only keep open tenders, so closed ones drop off. If the user wants a different search, tell them to text CHANGE.";
 
 /** Free-text question from an active user. The model picks an action and a short sentence; code lists the tenders. */
 export async function askNebius(
   env: Record<string, string | undefined>,
   question: string,
-  context: { summary: string; where: string; sent: number; unseen: number }
+  context: { summary: string; where: string; sent: number; unseen: number; items?: string[] }
 ): Promise<AskResult> {
   if (!nebiusReady(env)) return { badge: offlineBadge(), action: null, text: null };
   const prompt =
-    `PROFILE: ${context.summary} in ${context.where}\nMATCHES ALREADY SENT: ${context.sent}\nUNSEEN OPEN MATCHES: ${context.unseen}\nQUESTION: ${question.slice(0, 300)}`;
+    `PROFILE: ${context.summary} in ${context.where}\nMATCHES ALREADY SENT: ${context.sent}\nUNSEEN OPEN MATCHES: ${context.unseen}\nCURRENT MATCHES:\n${(context.items || []).join("\n") || "(none)"}\nQUESTION: ${question.slice(0, 300)}`;
   try {
     const result = await completeWithNebius(prompt, {
       systemPrompt: ASK_SYSTEM,
@@ -158,5 +162,49 @@ export async function askNebius(
     }
   } catch {
     return { badge: offlineBadge(), action: null, text: null };
+  }
+}
+
+export interface RelevanceResult {
+  badge: BadgeSnapshot;
+  /** 1-based positions the model judged to be about the work, or null when it did not answer in time. */
+  keep: number[] | null;
+}
+
+const RELEVANCE_TIMEOUT_MS = 4000;
+
+const RELEVANCE_SYSTEM =
+  "You screen public tender notices. JSON only: {\"relevant\":[numbers]}. " +
+  "Keep a notice only if its main subject is the requested work. Drop notices that mention it in passing, or are about something else. " +
+  "Titles are English followed by the original language. An empty list is a valid answer.";
+
+/** Second opinion on weak candidates. Never raises an error: a slow or broken call returns keep: null. */
+export async function judgeRelevance(
+  env: Record<string, string | undefined>,
+  work: string,
+  where: string,
+  items: Array<{ title: string; buyer: string }>
+): Promise<RelevanceResult> {
+  if (!nebiusReady(env) || items.length === 0) return { badge: offlineBadge(), keep: null };
+  const lines = items.map((item, index) => `${index + 1}. ${item.title.slice(0, 140)} | ${item.buyer.slice(0, 40)}`);
+  try {
+    const result = await completeWithNebius(`WORK: ${work}\nPLACE: ${where}\nNOTICES:\n${lines.join("\n")}`, {
+      systemPrompt: RELEVANCE_SYSTEM,
+      temperature: 0,
+      maxTokens: 90,
+      timeoutMs: RELEVANCE_TIMEOUT_MS,
+      env,
+    });
+    const badge = liveBadge(result.telemetry);
+    const raw = result.text.replace(/<think>[\s\S]*?<\/think>/gi, "");
+    const start = raw.indexOf("{");
+    const end = raw.lastIndexOf("}");
+    if (start < 0 || end <= start) return { badge, keep: null };
+    const parsed = JSON.parse(raw.slice(start, end + 1)) as { relevant?: unknown };
+    if (!Array.isArray(parsed.relevant)) return { badge, keep: null };
+    const keep = parsed.relevant.filter((n): n is number => Number.isInteger(n) && n >= 1 && n <= items.length);
+    return { badge, keep: [...new Set(keep)] };
+  } catch {
+    return { badge: offlineBadge(), keep: null };
   }
 }

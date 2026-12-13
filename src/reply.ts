@@ -3,6 +3,9 @@ import type { Coverage, Tender } from "./types.ts";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
+/** Matches collected per search. A search that reaches it has more behind it than the number shows. */
+export const MATCH_CAP = 30;
+
 export function formatMoney(amount: number | null, currency: string | null): string {
   if (amount == null) return "value not listed";
   const symbols: Record<string, string> = { USD: "$", GBP: "£", EUR: "€", AUD: "A$" };
@@ -20,6 +23,10 @@ export function formatDeadline(deadline: string): string {
 
 export function greeting(): string {
   return "Hi, I'm TenderPing. What do you do, and where do you work?\n\nExample: commercial cleaning, Texas\n\nI'll text open public contracts. STOP pauses anytime.";
+}
+
+export function changePrompt(): string {
+  return "Sure. What kind of work, and where?\n\nExample: commercial cleaning, Texas";
 }
 
 export function askWork(): string {
@@ -58,32 +65,50 @@ export function cadenceNote(cadence: "daily" | "instant", hour: number): string 
   return `Daily note set for ${label}. NOW switches to instant. STOP pauses.`;
 }
 
-function clip(value: string, max: number): string {
+export function clip(value: string, max: number): string {
   const clean = value.replace(/\s+/g, " ").trim();
-  return clean.length <= max ? clean : clean.slice(0, max - 1).trimEnd() + "…";
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const space = cut.lastIndexOf(" ");
+  return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:–-]+$/, "") + "…";
 }
 
 /** One tender as a short text block: "1/3 Title", then buyer, value and deadline, then its source link. */
 export function tenderLine(tender: Tender, index: number, total = 0): string {
   const label = total > 0 ? `${index}/${total}` : `${index}.`;
   const facts = [clip(tender.buyer, 48)];
-  if (tender.valueAmount != null) facts.push(formatMoney(tender.valueAmount, tender.valueCurrency));
+  if (tender.valueAmount != null && tender.valueAmount > 100 && tender.valueCurrency) facts.push(formatMoney(tender.valueAmount, tender.valueCurrency));
   facts.push(formatDeadline(tender.deadline));
-  const lines = [`${label} ${clip(tender.title, 100)}`, facts.join(" · ")];
+  const lines = [`${label} ${clip(tender.title, 96)}`, facts.join(" · ")];
   if (tender.url) lines.push(tender.url);
   return lines.join("\n");
 }
 
-export function matchIntro(summary: string, coverage: Coverage[], count: number): string {
+export function matchIntro(summary: string, coverage: Coverage[], shown: number, total = shown): string {
   const where = coverageLabel(coverage);
-  if (count === 0) return `No open ${summary} contracts in ${where} right now. I'll keep watching.`;
-  const noun = count === 1 ? "match" : "matches";
-  return `${count} open ${noun} for ${summary} in ${where}.`;
+  if (total === 0) return nothingOpen(summary, coverage);
+  if (total >= MATCH_CAP) return `Lots of open matches for ${summary} in ${where}. The top ${shown}:`;
+  if (total > shown) return `${total} open matches for ${summary} in ${where}. Top ${shown}:`;
+  if (total < 3) return `${total} strong ${total === 1 ? "match" : "matches"} for ${summary} in ${where}:`;
+  return `${total} open matches for ${summary} in ${where}:`;
 }
 
-export function matchFooter(exhausted: boolean): string {
-  if (exhausted) return "That's all I can see for now. I'll text new ones. NOW for instant, or 8am for a daily time.";
-  return "MORE for more. NOW for instant, or 8am for a daily time. STOP pauses.";
+export function moreIntro(summary: string, coverage: Coverage[], shown: number): string {
+  return `${shown} more for ${summary} in ${coverageLabel(coverage)}:`;
+}
+
+/** What follows a page of matches. `remaining` is how many unseen matches are left, `total` how many there are. */
+export function matchFooter(remaining: number, total: number): string {
+  if (remaining > 0) return `MORE for the next ${Math.min(3, remaining)}. NOW for instant, or 8am for a daily time. STOP pauses.`;
+  if (total >= MATCH_CAP) return `That's the top ${total} for now. CHANGE to narrow it, like adding a region. I'll text you new ones.`;
+  if (total < 3) return `That's all the strong matches I found. CHANGE to try a wider search, like "IT services". I'll text you new ones.`;
+  return `That's all ${total}. I'll text you new ones. NOW for instant, or 8am for a daily time. CHANGE to widen your search.`;
+}
+
+export function allSeen(summary: string, coverage: Coverage[], total: number): string {
+  if (total >= MATCH_CAP) return `That's the top ${total} matches for ${summary} in ${coverageLabel(coverage)}. I'll text you when a new one appears. CHANGE to narrow your search.`;
+  const base = `That's all ${total} ${total === 1 ? "match" : "matches"} for ${summary} in ${coverageLabel(coverage)}. I'll text you when a new one appears. CHANGE to widen your search`;
+  return total < 3 ? `${base}, like "IT services".` : `${base}.`;
 }
 
 export function emptyMore(summary: string, coverage: Coverage[]): string {
@@ -128,7 +153,19 @@ export function restartIntro(summary: string, coverage: Coverage[], count: numbe
 }
 
 export function nothingOpen(summary: string, coverage: Coverage[]): string {
-  return `No open ${summary} contracts in ${coverageLabel(coverage)} right now. I'll text you when one appears.`;
+  return `No strong matches for ${summary} in ${coverageLabel(coverage)} right now. I'll text you when one appears. CHANGE to try a wider search, like "IT services".`;
 }
 
 export const EXPIRED_NOTE = "I only keep open tenders, so closed ones drop off. MORE shows further open matches.";
+
+export function noCoverage(coverage: Coverage[]): string {
+  return `I don't carry tenders for ${coverageLabel(coverage)} yet. I cover the US, the UK and EU countries. CHANGE to pick one of those.`;
+}
+
+export function stoppedNote(): string {
+  return "You're paused. Text START to get tenders again.";
+}
+
+export function smallTalk(summary: string, coverage: Coverage[]): string {
+  return `I'm watching ${summary} in ${coverageLabel(coverage)}. MORE shows the next matches, CHANGE edits the search, STOP pauses.`;
+}

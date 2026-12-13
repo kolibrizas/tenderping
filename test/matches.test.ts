@@ -70,7 +70,7 @@ test("the first matches are listed as real items with links, in at most 3 short 
   const replies = await say("Websites Lithuania");
   const all = replies.join("\n");
   assert.ok(replies.length >= 1 && replies.length <= 3);
-  assert.match(all, /3 open matches for websites in Lithuania/);
+  assert.match(all, /5 open matches for websites in Lithuania\. Top 3:/);
   for (const index of [1, 2, 3]) assert.match(all, new RegExp(`${index}/3 `));
   assert.equal((all.match(/https:\/\/ted\.europa\.eu\//g) || []).length, 3);
   assert.match(all, /due 22 Dec 2026/);
@@ -85,26 +85,27 @@ test("no matches means an honest empty reply, even if the model claims 3", async
     await say("START");
     const all = (await say("Websites Lithuania")).join("\n");
     assert.doesNotMatch(all, /3 open matches/);
-    assert.match(all, /No open websites contracts in Lithuania/);
+    assert.match(all, /No strong matches for websites in Lithuania/);
   } finally {
     await mock.close();
   }
 });
 
-test("MORE pages three at a time, then starts again from the top instead of dead-ending", async () => {
+test("MORE pages three at a time, then says once that it is all and does not repeat items", async () => {
   const { say } = setup(FIVE);
   await say("START");
   const first = (await say("Websites Lithuania")).join("\n");
   const second = (await say("More")).join("\n");
-  assert.match(second, /2 open matches/);
+  assert.match(second, /2 more for websites in Lithuania/);
   const firstIds = first.match(/detail\/(\w+)/g) || [];
   const secondIds = second.match(/detail\/(\w+)/g) || [];
   assert.equal(firstIds.length, 3);
   assert.equal(secondIds.length, 2);
   assert.equal(new Set([...firstIds, ...secondIds]).size, 5);
   const third = (await say("more")).join("\n");
-  assert.match(third, /every open match/);
-  assert.equal((third.match(/detail\/(\w+)/g) || []).length, 3);
+  assert.match(third, /That's all 5 matches for websites in Lithuania/);
+  assert.equal((third.match(/detail\/(\w+)/g) || []).length, 0);
+  assert.equal((await say("MORE")).join("\n"), third);
 });
 
 test("MORE never shows a stale trade from the model", async () => {
@@ -160,5 +161,5 @@ test("free-text questions still list tenders when Nebius is unavailable", async 
   assert.match(older, /only keep open tenders/);
   assert.ok((older.match(/detail\/(\w+)/g) || []).length >= 1);
   const longer = (await say("more tenders in Lithuania please")).join("\n");
-  assert.ok((longer.match(/detail\/(\w+)/g) || []).length >= 1);
+  assert.match(longer, /That's all 5 matches/);
 });

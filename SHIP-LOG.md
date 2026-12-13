@@ -23,3 +23,16 @@ Second real user test found three problems: the matches were never listed, a sta
 - MORE pages three at a time and starts again from the top when nothing is unseen. A message only counts as MORE if it is short, so "more tenders in Poland?" is a question.
 - Free-text questions go to Nebius with the profile and match counts as context. It picks "show current", "show more" or "answer" and writes one short sentence. The code lists the tenders, so links are never invented. Without Nebius a keyword fallback does the same.
 - Plural keywords match singular titles ("websites" finds "website"). Websites and web design count as IT work.
+
+## v1.3 — 13 Dec 2026
+
+Third real user test and a persona pass (14 scripted conversations on live tender data: typos, one-liners, place first, vague trades, Lithuanian, US/UK/AU/EU, emoji, gibberish, STOP/START, mid-chat questions). Fixed what they found.
+
+- Relevance: a tender counts only if the work shows up in its title or description, or it carries a narrow CPV/NAICS code (website design 72413000, not broad 72000000). Lithuanian, German and French stems count (svetainė, valymas, Reinigung). Notices that only mention the work in passing are judged by Nebius, or dropped when there are plenty of better ones. Weak matches are dropped, not padded: "1 strong match".
+- Duplicates (same title, different buyer; near-identical titles) are merged. Titles cut at a word boundary. Trivial values like "£1" are hidden.
+- MORE never repeats a list. When nothing is unseen it says so once and suggests a wider search. Searches that reach the 30-match cap say "Lots of open matches" instead of a misleading count.
+- Questions are answered from the data: "how much are these worth?", "what's the deadline on #2?", "tell me about #1", "any in London?". The rest goes to Nebius with the current matches as context.
+- Typos ("constrution texas"), Lithuanian input ("valymo paslaugos Vilniuje"), cities (London, Dublin, Houston, Berlin) and "construction Texas" typed mid-chat are understood. A new trade plus place switches the search.
+- Greetings, thanks and emoji no longer start a search or get re-listed. Gibberish asks again. A paused user gets "You're paused. Text START". Places with no data (Australia) say so.
+- US and UK notices rarely name a state or city, so those searches say they are country-wide, with notices naming the place ranked first.
+- Persona harness: scripts/personas.ts runs the conversations through the real handler with an in-memory database (no Linq, no telemetry, no stored users).

@@ -212,15 +212,21 @@ export function sentIds(db: AppDb, userId: string): string[] {
 
 /** Tender ids most recently sent to the user, newest batch first, in the order they were sent. */
 export function recentSentIds(db: AppDb, userId: string, limit: number): string[] {
+  const latest = db.prepare("SELECT MAX(sent_at) AS at FROM sent_alerts WHERE user_id = ?").get(userId) as { at: string | null };
+  if (!latest?.at) return [];
   const rows = db
-    .prepare("SELECT tender_id FROM sent_alerts WHERE user_id = ? ORDER BY sent_at DESC, rowid ASC LIMIT ?")
-    .all(userId, limit) as Array<{ tender_id: string }>;
+    .prepare("SELECT tender_id FROM sent_alerts WHERE user_id = ? AND sent_at = ? ORDER BY rowid ASC LIMIT ?")
+    .all(userId, latest.at, limit) as Array<{ tender_id: string }>;
   return rows.map((row) => row.tender_id);
 }
 
+let batchCounter = 0;
+
 export function markSent(db: AppDb, userId: string, tenderIds: string[]): void {
   const stmt = db.prepare("INSERT OR IGNORE INTO sent_alerts (user_id, tender_id, sent_at) VALUES (?, ?, ?)");
-  const stamp = nowIso();
+  // One stamp per batch, with a counter so two batches in the same millisecond stay apart.
+  batchCounter += 1;
+  const stamp = `${nowIso()}#${String(batchCounter).padStart(8, "0")}`;
   for (const tenderId of tenderIds) stmt.run(userId, tenderId, stamp);
 }
 
