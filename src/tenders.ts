@@ -65,10 +65,14 @@ export class TenderKiteSource implements TenderSource {
   private db: DatabaseSync | null = null;
   private readonly filePath: string;
   private readonly columns: ColumnMap;
+  private readonly limit: number;
+  private cache: { asOf: string; at: number; rows: Tender[] } | null = null;
+  private static readonly CACHE_MS = 10 * 60 * 1000;
 
-  constructor(filePath: string, columns: ColumnMap) {
+  constructor(filePath: string, columns: ColumnMap, limit = 2000) {
     this.filePath = filePath;
     this.columns = columns;
+    this.limit = Number.isFinite(limit) && limit > 0 ? Math.floor(limit) : 2000;
   }
 
   private connection(): DatabaseSync {
@@ -77,6 +81,14 @@ export class TenderKiteSource implements TenderSource {
   }
 
   listOpen(asOf: string): Tender[] {
+    const now = Date.now();
+    if (this.cache && this.cache.asOf === asOf && now - this.cache.at < TenderKiteSource.CACHE_MS) return this.cache.rows;
+    const rows = this.query(asOf);
+    this.cache = { asOf, at: now, rows };
+    return rows;
+  }
+
+  private query(asOf: string): Tender[] {
     const db = this.connection();
     const c = this.columns;
     const tables = db.prepare("SELECT name FROM sqlite_master WHERE type = 'table'").all() as Array<{ name: string }>;
@@ -91,7 +103,7 @@ export class TenderKiteSource implements TenderSource {
     if (missing.length) {
       throw new Error(`TenderKite schema mismatch. Missing ${missing.join(", ")}. Columns: ${[...have].join(", ")}`);
     }
-    const sql = `SELECT * FROM ${c.table} WHERE lower(${c.status}) IN ('open', 'active') AND (${c.deadline} IS NULL OR ${c.deadline} >= ?) LIMIT 2000`;
+    const sql = `SELECT * FROM ${c.table} WHERE lower(${c.status}) IN ('open', 'active') AND (${c.deadline} IS NULL OR ${c.deadline} >= ?)${have.has(c.published) ? ` ORDER BY ${c.published} DESC` : ""} LIMIT ${this.limit}`;
     const rows = db.prepare(sql).all(asOf) as Array<Record<string, unknown>>;
     return rows.map((row) => this.mapRow(row)).filter((row): row is Tender => !!row);
   }
@@ -140,7 +152,8 @@ export function createTenderSource(options: {
   tendersDbPath: string;
   samplePath: string;
   columns: ColumnMap;
+  tenderLimit?: number;
 }): TenderSource {
-  if (options.tendersDbPath) return new TenderKiteSource(options.tendersDbPath, options.columns);
+  if (options.tendersDbPath) return new TenderKiteSource(options.tendersDbPath, options.columns, options.tenderLimit);
   return new SampleTenderSource(options.samplePath);
 }

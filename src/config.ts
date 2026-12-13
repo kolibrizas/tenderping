@@ -24,6 +24,7 @@ export interface AppConfig {
   appDbPath: string;
   samplePath: string;
   tendersDbPath: string;
+  tenderLimit: number;
   columns: ColumnMap;
   linqApiKey: string;
   linqWebhookSecret: string;
@@ -68,6 +69,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AppConfig {
     appDbPath: env.APP_DB_PATH || "data/app.db",
     samplePath: env.SAMPLE_TENDERS_PATH || "fixtures/sample-tenders.json",
     tendersDbPath: (env.TENDERS_DB_PATH || "").trim(),
+    tenderLimit: Number(env.TENDER_LIMIT || 2000) || 2000,
     columns: {
       table: ident(env.TENDER_TABLE, "tenders"),
       id: ident(env.TENDER_COL_ID, "id"),

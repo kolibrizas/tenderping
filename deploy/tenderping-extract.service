@@ -1,0 +1,10 @@
+[Unit]
+Description=TenderPing: refresh tender extract from TenderKite nightly backup (read-only)
+
+[Service]
+Type=oneshot
+Nice=10
+IOSchedulingClass=idle
+ExecStart=/usr/bin/python3 /opt/tenderping/bin/extract-tenderkite.py
+ExecStartPost=/bin/chown tenderping:tenderping /opt/tenderping/data/tenders.sqlite3
+ExecStartPost=/bin/chmod 640 /opt/tenderping/data/tenders.sqlite3
