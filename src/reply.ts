@@ -58,8 +58,20 @@ export function cadenceNote(cadence: "daily" | "instant", hour: number): string 
   return `Daily note set for ${label}. NOW switches to instant. STOP pauses.`;
 }
 
-export function tenderLine(tender: Tender, index: number): string {
-  return `${index}. ${tender.title}\n${tender.buyer} · ${formatMoney(tender.valueAmount, tender.valueCurrency)} · ${formatDeadline(tender.deadline)}\n${tender.url}`;
+function clip(value: string, max: number): string {
+  const clean = value.replace(/\s+/g, " ").trim();
+  return clean.length <= max ? clean : clean.slice(0, max - 1).trimEnd() + "…";
+}
+
+/** One tender as a short text block: "1/3 Title", then buyer, value and deadline, then its source link. */
+export function tenderLine(tender: Tender, index: number, total = 0): string {
+  const label = total > 0 ? `${index}/${total}` : `${index}.`;
+  const facts = [clip(tender.buyer, 48)];
+  if (tender.valueAmount != null) facts.push(formatMoney(tender.valueAmount, tender.valueCurrency));
+  facts.push(formatDeadline(tender.deadline));
+  const lines = [`${label} ${clip(tender.title, 100)}`, facts.join(" · ")];
+  if (tender.url) lines.push(tender.url);
+  return lines.join("\n");
 }
 
 export function matchIntro(summary: string, coverage: Coverage[], count: number): string {
@@ -78,14 +90,45 @@ export function emptyMore(summary: string, coverage: Coverage[]): string {
   return `No further open matches for ${summary} in ${coverageLabel(coverage)}. I'll text you when a new one appears.`;
 }
 
+const MESSAGE_BUDGET = 480;
+
+/** Packs the intro, the tender blocks and the footer into 1 to 3 iMessage-friendly texts. */
 export function packMessages(intro: string, tenders: Tender[], footer: string): string[] {
-  const blocks = tenders.map((tender, index) => tenderLine(tender, index + 1));
-  const all = [intro, ...blocks, footer].filter(Boolean).join("\n\n");
-  if (all.length <= 520) return [all];
-  const middle = blocks.join("\n\n");
-  return [intro, middle, footer].filter((part) => part.trim().length > 0);
+  const blocks = [intro, ...tenders.map((tender, index) => tenderLine(tender, index + 1, tenders.length)), footer].filter(
+    (part) => part && part.trim().length > 0
+  );
+  const messages: string[] = [];
+  let current = "";
+  for (const block of blocks) {
+    if (current && current.length + 2 + block.length > MESSAGE_BUDGET) {
+      messages.push(current);
+      current = block;
+    } else {
+      current = current ? current + "\n\n" + block : block;
+    }
+  }
+  if (current) messages.push(current);
+  while (messages.length > 3) {
+    const last = messages.pop() as string;
+    messages[messages.length - 1] += "\n\n" + last;
+  }
+  return messages;
 }
 
 export function digestIntro(summary: string, coverage: Coverage[], count: number): string {
   return `New today: ${count} open ${count === 1 ? "match" : "matches"} for ${summary} in ${coverageLabel(coverage)}.`;
 }
+
+export function currentIntro(summary: string, coverage: Coverage[], count: number): string {
+  return `Your ${count === 1 ? "current match" : `${count} current matches`} for ${summary} in ${coverageLabel(coverage)}:`;
+}
+
+export function restartIntro(summary: string, coverage: Coverage[], count: number): string {
+  return `That's every open match I have for ${summary} in ${coverageLabel(coverage)}. Here are the top ${count} again:`;
+}
+
+export function nothingOpen(summary: string, coverage: Coverage[]): string {
+  return `No open ${summary} contracts in ${coverageLabel(coverage)} right now. I'll text you when one appears.`;
+}
+
+export const EXPIRED_NOTE = "I only keep open tenders, so closed ones drop off. MORE shows further open matches.";

@@ -183,7 +183,7 @@ export function parseProfile(text: string): ParsedProfile {
     .filter((word) => word && !FUNCTION_WORDS.has(word.toLowerCase()) && !STOPWORDS.has(word.toLowerCase()));
   const ownPhrase = words.join(" ").toLowerCase();
   const summary = tidySummary(
-    nouns.length === 1 && words.length >= 2 && words.length <= 4
+    nouns.length === 1 && words.length >= 1 && words.length <= 4
       ? ownPhrase
       : nouns.length
         ? nouns.join(" and ")
@@ -203,7 +203,9 @@ export function parseProfile(text: string): ParsedProfile {
 
 function wordHit(haystack: string, needle: string): boolean {
   if (needle.length <= 3) return new RegExp(`\\b${escapeRegExp(needle)}\\b`, "i").test(haystack);
-  return haystack.toLowerCase().includes(needle.toLowerCase());
+  const lower = needle.toLowerCase();
+  const stem = lower.length > 4 && /[^s]s$/.test(lower) ? lower.slice(0, -1) : lower;
+  return haystack.toLowerCase().includes(stem);
 }
 
 function covers(tender: Tender, coverage: Coverage): boolean {

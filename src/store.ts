@@ -210,6 +210,14 @@ export function sentIds(db: AppDb, userId: string): string[] {
   return rows.map((row) => row.tender_id);
 }
 
+/** Tender ids most recently sent to the user, newest batch first, in the order they were sent. */
+export function recentSentIds(db: AppDb, userId: string, limit: number): string[] {
+  const rows = db
+    .prepare("SELECT tender_id FROM sent_alerts WHERE user_id = ? ORDER BY sent_at DESC, rowid ASC LIMIT ?")
+    .all(userId, limit) as Array<{ tender_id: string }>;
+  return rows.map((row) => row.tender_id);
+}
+
 export function markSent(db: AppDb, userId: string, tenderIds: string[]): void {
   const stmt = db.prepare("INSERT OR IGNORE INTO sent_alerts (user_id, tender_id, sent_at) VALUES (?, ?, ?)");
   const stamp = nowIso();

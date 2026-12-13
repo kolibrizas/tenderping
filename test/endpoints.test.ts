@@ -141,7 +141,7 @@ test("live badge uses the mock API response and the model id from env", async ()
     const response = await app.request("/api/brain", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ message: "START", sessionId: "live-badge" }),
+      body: JSON.stringify({ message: "commercial cleaning, Texas", sessionId: "live-badge" }),
     });
     const body = await response.json();
     assert.equal(capturedModel, model);

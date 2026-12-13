@@ -1,20 +1,23 @@
 import type { AppConfig } from "./config.ts";
-import { isPlaceWord, parseProfile, rankTenders, tidySummary, type ParsedProfile } from "./match.ts";
-import { consultNebius, type MindResult } from "./mind.ts";
+import { coverageLabel, isPlaceWord, parseProfile, rankTenders, tidySummary, type ParsedProfile } from "./match.ts";
+import { askNebius, consultNebius, type AskAction, type MindResult } from "./mind.ts";
 import {
   askRegion,
   askRegionAgain,
   askWork,
   askWorkIn,
   cadenceNote,
+  currentIntro,
   digestIntro,
-  emptyMore,
+  EXPIRED_NOTE,
   greeting,
   helpText,
   matchFooter,
   matchIntro,
+  nothingOpen,
   packMessages,
   paused,
+  restartIntro,
   watching,
 } from "./reply.ts";
 import {
@@ -22,6 +25,8 @@ import {
   clearSent,
   ensureUser,
   markSent,
+  readBadge,
+  recentSentIds,
   saveBadge,
   saveProfile,
   sentIds,
@@ -123,13 +128,6 @@ function mergeParsed(parsed: ParsedProfile, intent: MindResult["intent"]): Parse
   };
 }
 
-function acceptSentence(reply: string | null, draft: string): string {
-  if (!reply) return draft;
-  if (reply.length < 8 || reply.length > 220) return draft;
-  if (/https?:\/\//i.test(reply)) return draft;
-  return reply;
-}
-
 function listSafe(deps: BrainDeps): Tender[] {
   try {
     return deps.source.listOpen(asOf(deps));
@@ -139,14 +137,12 @@ function listSafe(deps: BrainDeps): Tender[] {
   }
 }
 
-async function once(deps: BrainDeps, userText: string, replies: string[]): Promise<BrainResult> {
-  const mind = await consultNebius(deps.env || process.env, userText, replies[0] || userText);
-  const draft = replies[0] || "";
-  const keepFacts = /https?:\/\//i.test(draft);
-  let first = keepFacts ? draft : acceptSentence(mind.intent?.reply ?? null, draft);
-  if (/paus/i.test(draft) && !/paus/i.test(first)) first = draft;
-  const next = [first, ...replies.slice(1)].filter((part) => part.trim());
-  return { replies: next, badge: mind.badge };
+/**
+ * Deterministic reply. The model never rewrites command replies: it once invented a trade ("IT projects")
+ * and a count ("3 open matches") that the data did not back. The last live badge is kept as is.
+ */
+function plain(deps: BrainDeps, replies: string[]): BrainResult {
+  return { replies: replies.filter((part) => part.trim()), badge: readBadge(deps.db) };
 }
 
 export async function handleIncoming(
@@ -165,13 +161,23 @@ export async function handleIncoming(
   return result;
 }
 
-async function route(deps: BrainDeps, user: StoredUser, text: string): Promise<BrainResult> {
+const ONE_SHOT = new Set(["HELP", "STOP", "MORE", "NOW", "DAILY"]);
+
+/** A command only counts when the whole message is short, so "more tenders in Poland?" is a question, not MORE. */
+function commandFor(text: string): string {
   const command = commandOf(text);
-  if (!text) return once(deps, "hello", [askWork()]);
-  if (command === "HELP") return once(deps, text, [helpText()]);
+  if (!command) return "";
+  if (command === "START" || command === "CHANGE") return command;
+  return ONE_SHOT.has(command) && text.trim().split(/\s+/).length <= 3 ? command : "";
+}
+
+async function route(deps: BrainDeps, user: StoredUser, text: string): Promise<BrainResult> {
+  const command = commandFor(text);
+  if (!text) return plain(deps, [askWork()]);
+  if (command === "HELP") return plain(deps, [helpText()]);
   if (command === "STOP") {
     setStatus(deps.db, user.id, "stopped");
-    return once(deps, text, [paused()]);
+    return plain(deps, [paused()]);
   }
 
   const cadence = parseCadence(text);
@@ -179,10 +185,10 @@ async function route(deps: BrainDeps, user: StoredUser, text: string): Promise<B
     const next = cadence || (command === "NOW" ? { cadence: "instant" as const } : { cadence: "daily" as const, hour: 8 });
     const hour = next.hour ?? user.profile.digestHour;
     setCadence(deps.db, user.id, next.cadence, hour);
-    return once(deps, text, [cadenceNote(next.cadence, hour)]);
+    return plain(deps, [cadenceNote(next.cadence, hour)]);
   }
 
-  if (command === "MORE") return once(deps, text, more(deps, user));
+  if (command === "MORE") return plain(deps, showMore(deps, user));
 
   const settingUp =
     command === "START" ||
@@ -191,26 +197,84 @@ async function route(deps: BrainDeps, user: StoredUser, text: string): Promise<B
     user.status === "need_region" ||
     user.status === "stopped";
   if (settingUp) return setup(deps, user, text, command);
-  if (user.status === "active" && user.profile) return once(deps, text, [watching(user.profile.summary, user.profile.coverage)]);
-  return once(deps, text, [greeting()]);
+  if (user.status === "active" && user.profile) return ask(deps, user, text);
+  return plain(deps, [greeting()]);
 }
 
-function more(deps: BrainDeps, user: StoredUser): string[] {
-  if (user.status === "stopped") return [paused()];
-  if (!user.profile || user.profile.coverage.length === 0 || (user.profile.keywords.length === 0 && user.profile.cpv.length === 0)) {
-    return [askWork()];
+function hasSearch(profile: Profile | null): profile is Profile {
+  return !!profile && profile.coverage.length > 0 && (profile.keywords.length > 0 || profile.cpv.length > 0 || profile.naics.length > 0);
+}
+
+/** The matches the user was last sent that are still open, in the order they were sent. */
+function showCurrent(deps: BrainDeps, user: StoredUser): string[] {
+  const profile = user.profile;
+  if (!hasSearch(profile)) return [askWork()];
+  const open = listSafe(deps);
+  const byId = new Map(open.map((tender) => [tender.id, tender]));
+  let hits = recentSentIds(deps.db, user.id, 3)
+    .map((id) => byId.get(id))
+    .filter((tender): tender is Tender => !!tender && tender.deadline >= asOf(deps));
+  if (!hits.length) {
+    hits = rankTenders(open, profile, { asOf: asOf(deps), limit: 3 });
+    markSent(deps.db, user.id, hits.map((tender) => tender.id));
   }
+  if (!hits.length) return [nothingOpen(profile.summary, profile.coverage)];
+  return packMessages(currentIntro(profile.summary, profile.coverage, hits.length), hits, "MORE for more. STOP pauses.");
+}
+
+/** Next three unseen open matches. With none unseen, start again from the top so MORE never dead-ends. */
+function showMore(deps: BrainDeps, user: StoredUser): string[] {
+  if (user.status === "stopped") return [paused()];
+  const profile = user.profile;
+  if (!hasSearch(profile)) return [askWork()];
   const open = listSafe(deps);
   const exclude = sentIds(deps.db, user.id);
-  const hits = rankTenders(open, user.profile, { asOf: asOf(deps), limit: 3, excludeIds: exclude });
-  if (!hits.length) return [emptyMore(user.profile.summary, user.profile.coverage)];
+  let hits = rankTenders(open, profile, { asOf: asOf(deps), limit: 3, excludeIds: exclude });
+  let intro = "";
+  if (!hits.length) {
+    hits = rankTenders(open, profile, { asOf: asOf(deps), limit: 3 });
+    if (!hits.length) return [nothingOpen(profile.summary, profile.coverage)];
+    clearSent(deps.db, user.id);
+    intro = restartIntro(profile.summary, profile.coverage, hits.length);
+  } else {
+    intro = matchIntro(profile.summary, profile.coverage, hits.length);
+  }
   markSent(deps.db, user.id, hits.map((tender) => tender.id));
-  const remaining = rankTenders(open, user.profile, {
+  const remaining = rankTenders(open, profile, {
     asOf: asOf(deps),
     limit: 1,
-    excludeIds: [...exclude, ...hits.map((tender) => tender.id)],
+    excludeIds: sentIds(deps.db, user.id),
   });
-  return packMessages(matchIntro(user.profile.summary, user.profile.coverage, hits.length), hits, matchFooter(remaining.length === 0));
+  return packMessages(intro, hits, matchFooter(remaining.length === 0));
+}
+
+function guessAction(question: string): AskAction {
+  const q = question.toLowerCase();
+  if (/\b(more|older|old|earlier|other|another|else|next|further|previous|past|expired|closed)\b/.test(q)) return "show_more";
+  if (/\b(these|those|this|that|current|sent|list|show|which|what)\b/.test(q)) return "show_current";
+  return "answer";
+}
+
+async function ask(deps: BrainDeps, user: StoredUser, text: string): Promise<BrainResult> {
+  const profile = user.profile as Profile;
+  if (!hasSearch(profile)) return plain(deps, [askWork()]);
+  const open = listSafe(deps);
+  const unseen = rankTenders(open, profile, { asOf: asOf(deps), limit: 50, excludeIds: sentIds(deps.db, user.id) }).length;
+  const mind = await askNebius(deps.env || process.env, text, {
+    summary: profile.summary,
+    where: coverageLabel(profile.coverage),
+    sent: sentIds(deps.db, user.id).length,
+    unseen,
+  });
+  const action: AskAction = mind.action || guessAction(text);
+  let lead = mind.text ? mind.text.slice(0, 320) : "";
+  if (action === "answer") {
+    const fallback = `${watching(profile.summary, profile.coverage)}`;
+    return { replies: [lead || fallback], badge: mind.badge };
+  }
+  const list = action === "show_more" ? showMore(deps, user) : showCurrent(deps, user);
+  if (!lead && /\b(old|older|earlier|expired|closed|past|previous)\b/i.test(text)) lead = EXPIRED_NOTE;
+  return { replies: lead ? [lead, ...list] : list, badge: mind.badge };
 }
 
 function emptyProfile(user: StoredUser, tz: string, coverage: Profile["coverage"] = []): Profile {
@@ -233,7 +297,7 @@ async function setup(deps: BrainDeps, user: StoredUser, text: string, command: s
   if (restart && !body) {
     saveProfile(deps.db, user.id, emptyProfile(user, deps.config.digestTz), null);
     setStatus(deps.db, user.id, "need_profile");
-    return once(deps, text, [greeting()]);
+    return plain(deps, [greeting()]);
   }
 
   let parsed = parseProfile(body);
@@ -256,7 +320,7 @@ async function setup(deps: BrainDeps, user: StoredUser, text: string, command: s
     parsed = { ...parsed, coverage: saved.coverage, needsRegion: false };
   }
 
-  const hint = parsed.needsWork ? askWork() : parsed.needsRegion ? askRegion(parsed.summary) : matchIntro(parsed.summary, parsed.coverage, 3);
+  const hint = parsed.needsWork ? askWork() : parsed.needsRegion ? askRegion(parsed.summary) : "";
   const mind = await consultNebius(deps.env || process.env, body, hint);
   if (fillRegion) {
     const coverage = parsed.coverage.length ? parsed.coverage : mind.intent?.coverage || [];
@@ -268,14 +332,13 @@ async function setup(deps: BrainDeps, user: StoredUser, text: string, command: s
   if (parsed.needsWork) {
     saveProfile(deps.db, user.id, emptyProfile(user, deps.config.digestTz, parsed.coverage), null);
     setStatus(deps.db, user.id, "need_profile");
-    const ask = parsed.coverage.length ? askWorkIn(parsed.coverage) : askWork();
-    return { replies: [parsed.coverage.length ? ask : acceptSentence(mind.intent?.reply ?? null, ask)], badge: mind.badge };
+    const askText = parsed.coverage.length ? askWorkIn(parsed.coverage) : askWork();
+    return { replies: [askText], badge: mind.badge };
   }
   if (parsed.needsRegion) {
     saveProfile(deps.db, user.id, profileFrom(parsed, user.profile, deps.config.digestTz), null);
     setStatus(deps.db, user.id, "need_region");
-    const ask = fillRegion ? askRegionAgain(parsed.summary) : acceptSentence(mind.intent?.reply ?? null, askRegion(parsed.summary));
-    return { replies: [ask], badge: mind.badge };
+    return { replies: [fillRegion ? askRegionAgain(parsed.summary) : askRegion(parsed.summary)], badge: mind.badge };
   }
 
   const profile = profileFrom(parsed, user.profile, deps.config.digestTz);
@@ -283,8 +346,8 @@ async function setup(deps: BrainDeps, user: StoredUser, text: string, command: s
   setStatus(deps.db, user.id, "active");
   const hits = rankTenders(listSafe(deps), profile, { asOf: asOf(deps), limit: 3 });
   markSent(deps.db, user.id, hits.map((tender) => tender.id));
-  const intro = acceptSentence(mind.intent?.reply ?? null, matchIntro(profile.summary, profile.coverage, hits.length));
-  if (!hits.length) return { replies: [intro, matchFooter(true)], badge: mind.badge };
+  const intro = matchIntro(profile.summary, profile.coverage, hits.length);
+  if (!hits.length) return { replies: [intro], badge: mind.badge };
   const moreLeft = rankTenders(listSafe(deps), profile, {
     asOf: asOf(deps),
     limit: 1,
@@ -309,8 +372,6 @@ export async function deliverNewMatches(deps: BrainDeps, user: StoredUser, publi
     hits,
     "MORE for more. STOP pauses."
   );
-  const result = await once(deps, `New matches for ${user.profile.summary}`, replies);
-  for (const reply of result.replies) addTurn(deps.db, user.id, "out", reply);
-  saveBadge(deps.db, result.badge);
-  return result.replies;
+  for (const reply of replies) addTurn(deps.db, user.id, "out", reply);
+  return replies;
 }
