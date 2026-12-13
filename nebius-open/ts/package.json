@@ -1,0 +1,16 @@
+{
+  "name": "shipmas-nebius-open-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node smoke.test.ts"
+  },
+  "peerDependencies": {
+    "openai": ">=4.70.0",
+    "react": ">=18.0.0"
+  }
+}
