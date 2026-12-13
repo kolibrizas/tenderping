@@ -69,7 +69,41 @@ const ALIASES: Alias[] = [
   { pattern: /\bitaly\b/i, coverage: { country: "IT" } },
 ];
 
+const COUNTRY_NAMES: Array<[string, string]> = [
+  ["lithuania|lietuva", "LT"], ["latvia", "LV"], ["estonia", "EE"], ["poland", "PL"],
+  ["czech republic|czechia|czech", "CZ"], ["slovakia", "SK"], ["slovenia", "SI"], ["croatia", "HR"],
+  ["romania", "RO"], ["bulgaria", "BG"], ["hungary", "HU"], ["greece", "GR"], ["portugal", "PT"],
+  ["austria", "AT"], ["belgium", "BE"], ["denmark", "DK"], ["finland", "FI"], ["norway", "NO"],
+  ["switzerland", "CH"], ["luxembourg", "LU"], ["malta", "MT"], ["cyprus", "CY"], ["iceland", "IS"],
+  ["ukraine", "UA"], ["moldova", "MD"], ["serbia", "RS"], ["turkey|turkiye|t\u00fcrkiye", "TR"],
+  ["albania", "AL"], ["north macedonia|macedonia", "MK"], ["montenegro", "ME"], ["liechtenstein", "LI"],
+];
+for (const [names, code] of COUNTRY_NAMES) {
+  ALIASES.push({ pattern: new RegExp(`\\b(${names})\\b`, "i"), coverage: { country: code } });
+}
+
+/** Two-letter codes people type in capitals. Ambiguous ones (AT, NO, IS, BE, IT, ME) are left out on purpose. */
+const SAFE_CODES = new Set("LT LV EE PL CZ SK SI HR RO BG HU GR PT DK FI LU MT CY DE FR NL ES SE IE CH UA".split(" "));
+const CODE_RE = /\b[A-Z]{2}\b/g;
+
+const ACRONYMS = new Set(["it", "ai", "ict", "hvac", "erp", "crm", "saas", "gis", "hr", "cctv", "ngo", "ev", "uk", "us", "eu"]);
+const FUNCTION_WORDS = new Set([
+  "in", "of", "for", "and", "the", "a", "an", "at", "from", "we", "i", "do", "our", "my", "based", "near", "around",
+  "across", "cover", "covering", "work", "works", "working", "company", "business", "please", "need", "want",
+  "looking", "to", "with", "on", "mainly", "mostly", "only", "also", "is", "am", "are", "im",
+]);
+
+/** Keeps acronyms such as IT, HVAC and ICT uppercase inside a lower-case phrase. */
+export function tidySummary(value: string): string {
+  return value.replace(/[A-Za-z0-9]+/g, (word) => (ACRONYMS.has(word.toLowerCase()) ? word.toUpperCase() : word));
+}
+
+export function isPlaceWord(word: string): boolean {
+  return extractCoverage(word).length > 0;
+}
+
 export interface ParsedProfile {
+  hasTrade: boolean;
   summary: string;
   keywords: string[];
   cpv: string[];
@@ -105,13 +139,16 @@ export function extractCoverage(text: string): Coverage[] {
   for (const alias of ALIASES) {
     if (alias.pattern.test(text)) found.push({ ...alias.coverage });
   }
+  for (const code of text.match(CODE_RE) || []) {
+    if (SAFE_CODES.has(code)) found.push({ country: code });
+  }
   return dedupeCoverage(found);
 }
 
 function stripPlaces(text: string): string {
   let out = text;
   for (const alias of ALIASES) out = out.replace(alias.pattern, " ");
-  return out;
+  return out.replace(CODE_RE, (code) => (SAFE_CODES.has(code) ? " " : code));
 }
 
 export function parseProfile(text: string): ParsedProfile {
@@ -140,8 +177,20 @@ export function parseProfile(text: string): ParsedProfile {
   for (const word of leftover) {
     if (!keywords.includes(word)) keywords.push(word);
   }
-  const summary = nouns.length ? nouns.join(" and ") : leftover.slice(0, 4).join(" ") || "your work";
+  const words = stripPlaces(text)
+    .replace(/[^A-Za-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter((word) => word && !FUNCTION_WORDS.has(word.toLowerCase()) && !STOPWORDS.has(word.toLowerCase()));
+  const ownPhrase = words.join(" ").toLowerCase();
+  const summary = tidySummary(
+    nouns.length === 1 && words.length >= 2 && words.length <= 4
+      ? ownPhrase
+      : nouns.length
+        ? nouns.join(" and ")
+        : leftover.slice(0, 4).join(" ") || "your work"
+  );
   return {
+    hasTrade: nouns.length > 0,
     summary,
     keywords: [...new Set(keywords)].slice(0, 12),
     cpv: [...new Set(cpv)],
@@ -220,6 +269,13 @@ export function rankTenders(
   return ranked.slice(0, options.limit).map((row) => row.tender);
 }
 
+const NAME_BY_CODE: Record<string, string> = Object.fromEntries(
+  COUNTRY_NAMES.map(([names, code]) => {
+    const first = names.split("|")[0].replace(/\\u00fc/g, "ü");
+    return [code, first.replace(/\b\w/g, (ch) => ch.toUpperCase())];
+  })
+);
+
 export function countryName(code: string): string {
   const names: Record<string, string> = {
     US: "the US",
@@ -234,7 +290,7 @@ export function countryName(code: string): string {
     IE: "Ireland",
     IT: "Italy",
   };
-  return names[code] || code;
+  return names[code] || NAME_BY_CODE[code] || code;
 }
 
 export function coverageLabel(coverage: Coverage[]): string {

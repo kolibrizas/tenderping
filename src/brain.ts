@@ -1,9 +1,11 @@
 import type { AppConfig } from "./config.ts";
-import { parseProfile, rankTenders, type ParsedProfile } from "./match.ts";
+import { isPlaceWord, parseProfile, rankTenders, tidySummary, type ParsedProfile } from "./match.ts";
 import { consultNebius, type MindResult } from "./mind.ts";
 import {
   askRegion,
+  askRegionAgain,
   askWork,
+  askWorkIn,
   cadenceNote,
   digestIntro,
   emptyMore,
@@ -92,13 +94,26 @@ function profileFrom(parsed: ParsedProfile, previous: Profile | null, tz: string
 
 function mergeParsed(parsed: ParsedProfile, intent: MindResult["intent"]): ParsedProfile {
   if (!intent) return parsed;
-  const extra = intent.keywords.filter((word) => word.length > 3);
-  const keywords = [...new Set([...parsed.keywords, ...extra])];
+  const extra = intent.keywords.filter((word) => word.length > 3 && !isPlaceWord(word));
+  let summary = parsed.summary;
+  const tradeWords: string[] = [];
+  const modelTrade = intent.trade;
+  if (!parsed.hasTrade && modelTrade) {
+    summary = tidySummary(modelTrade.toLowerCase());
+    const fromTrade = parseProfile(modelTrade);
+    tradeWords.push(...fromTrade.keywords);
+    intent = { ...intent, cpv: [...intent.cpv, ...fromTrade.cpv], naics: [...intent.naics, ...fromTrade.naics] };
+    for (const word of modelTrade.toLowerCase().split(/[^a-z0-9]+/)) {
+      if (word.length > 2 && !isPlaceWord(word)) tradeWords.push(word);
+    }
+  }
+  const keywords = [...new Set([...parsed.keywords, ...tradeWords, ...extra])];
   const cpv = [...new Set([...parsed.cpv, ...intent.cpv])];
   const naics = [...new Set([...parsed.naics, ...intent.naics])];
   const coverage = parsed.coverage.length ? parsed.coverage : intent.coverage;
   return {
     ...parsed,
+    summary,
     keywords,
     cpv,
     naics,
@@ -198,39 +213,69 @@ function more(deps: BrainDeps, user: StoredUser): string[] {
   return packMessages(matchIntro(user.profile.summary, user.profile.coverage, hits.length), hits, matchFooter(remaining.length === 0));
 }
 
+function emptyProfile(user: StoredUser, tz: string, coverage: Profile["coverage"] = []): Profile {
+  return {
+    summary: "",
+    keywords: [],
+    cpv: [],
+    naics: [],
+    coverage,
+    cadence: user.profile?.cadence || "daily",
+    digestHour: user.profile?.digestHour ?? 8,
+    digestTz: user.profile?.digestTz || tz,
+  };
+}
+
 async function setup(deps: BrainDeps, user: StoredUser, text: string, command: string): Promise<BrainResult> {
-  const body = command === "START" || command === "CHANGE" ? restAfter(text, command) : text;
-  if ((command === "START" || command === "CHANGE") && !body) {
+  const restart = command === "START" || command === "CHANGE";
+  const body = restart ? restAfter(text, command) : text;
+  if (restart) clearSent(deps.db, user.id);
+  if (restart && !body) {
+    saveProfile(deps.db, user.id, emptyProfile(user, deps.config.digestTz), null);
     setStatus(deps.db, user.id, "need_profile");
-    if (command === "START" || command === "CHANGE") clearSent(deps.db, user.id);
     return once(deps, text, [greeting()]);
   }
-  if (command === "START" || command === "CHANGE") clearSent(deps.db, user.id);
 
   let parsed = parseProfile(body);
-  if (user.status === "need_region" && user.profile && parsed.needsWork) {
+  const saved = user.profile;
+  // Slot filling: once a question has been asked, the next answer fills that slot and never overwrites the other one.
+  const savedWork = !!saved && (saved.keywords.length > 0 || saved.cpv.length > 0 || saved.naics.length > 0);
+  const fillRegion = !restart && user.status === "need_region" && savedWork && !parsed.hasTrade;
+  if (fillRegion && saved) {
     parsed = {
-      ...parsed,
-      summary: user.profile.summary,
-      keywords: user.profile.keywords,
-      cpv: user.profile.cpv,
-      naics: user.profile.naics,
+      hasTrade: true,
+      summary: saved.summary,
+      keywords: saved.keywords,
+      cpv: saved.cpv,
+      naics: saved.naics,
+      coverage: parsed.coverage,
+      needsRegion: parsed.coverage.length === 0,
       needsWork: false,
     };
+  } else if (!restart && user.status === "need_profile" && saved && saved.coverage.length > 0 && parsed.coverage.length === 0) {
+    parsed = { ...parsed, coverage: saved.coverage, needsRegion: false };
   }
 
   const hint = parsed.needsWork ? askWork() : parsed.needsRegion ? askRegion(parsed.summary) : matchIntro(parsed.summary, parsed.coverage, 3);
   const mind = await consultNebius(deps.env || process.env, body, hint);
-  parsed = mergeParsed(parsed, mind.intent);
+  if (fillRegion) {
+    const coverage = parsed.coverage.length ? parsed.coverage : mind.intent?.coverage || [];
+    parsed = { ...parsed, coverage, needsRegion: coverage.length === 0 };
+  } else {
+    parsed = mergeParsed(parsed, mind.intent);
+  }
 
   if (parsed.needsWork) {
+    saveProfile(deps.db, user.id, emptyProfile(user, deps.config.digestTz, parsed.coverage), null);
     setStatus(deps.db, user.id, "need_profile");
-    return { replies: [acceptSentence(mind.intent?.reply ?? null, askWork())], badge: mind.badge };
+    const ask = parsed.coverage.length ? askWorkIn(parsed.coverage) : askWork();
+    return { replies: [parsed.coverage.length ? ask : acceptSentence(mind.intent?.reply ?? null, ask)], badge: mind.badge };
   }
   if (parsed.needsRegion) {
     saveProfile(deps.db, user.id, profileFrom(parsed, user.profile, deps.config.digestTz), null);
     setStatus(deps.db, user.id, "need_region");
-    return { replies: [acceptSentence(mind.intent?.reply ?? null, askRegion(parsed.summary))], badge: mind.badge };
+    const ask = fillRegion ? askRegionAgain(parsed.summary) : acceptSentence(mind.intent?.reply ?? null, askRegion(parsed.summary));
+    return { replies: [ask], badge: mind.badge };
   }
 
   const profile = profileFrom(parsed, user.profile, deps.config.digestTz);

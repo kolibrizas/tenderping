@@ -20,7 +20,7 @@ export const TRADES: Trade[] = [
   },
   {
     id: "it",
-    phrases: ["it services", "it support", "managed it", "cyber security", "cybersecurity", "software", "ict", "helpdesk"],
+    phrases: ["it services", "it support", "managed it", "cyber security", "cybersecurity", "software", "ict", "helpdesk", "it projects", "it project", "it consulting", "it solutions", "it systems", "it work", "it tenders", "it contracts", "information technology", "software development", "web development"],
     keywords: ["software", "cyber", "ict", "helpdesk", "it"],
     cpv: ["72000000"],
     naics: ["541512"],

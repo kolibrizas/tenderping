@@ -16,7 +16,7 @@ export interface Tender {
   region: string;
   bloc: "US" | "GB" | "EU" | "AU";
   status: "open" | "closed";
-  source: "sam.gov" | "find-a-tender" | "contracts-finder" | "ted" | "austender";
+  source: "sam.gov" | "find-a-tender" | "contracts-finder" | "ted" | "cvpis" | "austender";
   cpv: string[];
   naics: string[];
   keywords: string[];

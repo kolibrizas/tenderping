@@ -11,7 +11,7 @@ SRC = os.environ.get("TK_BACKUP", "/var/backups/sites/tenders/app-latest.sqlite3
 DST = os.environ.get("TP_TENDERS_DB", "/opt/tenderping/data/tenders.sqlite3")
 SOURCES = {"ted": "ted", "sam_api": "sam.gov", "sam_extract": "sam.gov",
            "find_a_tender": "find-a-tender", "contracts_finder": "contracts-finder",
-           "cvpis": "ted", "austender": "austender"}
+           "cvpis": "cvpis", "austender": "austender"}
 
 def codes(value):
     return ",".join(p for p in re.split(r"[\s,|;]+", value or "") if p)

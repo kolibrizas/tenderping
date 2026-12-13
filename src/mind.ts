@@ -5,14 +5,15 @@ import type { BadgeSnapshot, Coverage } from "./types.ts";
 
 export const OFFLINE_LABEL = "offline fallback";
 
-/** Fast-model aim is under 2s. Abort so a slow call still falls back inside that window. */
-export const HOT_PATH_TIMEOUT_MS = 2000;
+/** Linq wants a reply inside 15s. Give Nebius 6s, then fall back to the deterministic parser. */
+export const HOT_PATH_TIMEOUT_MS = 6000;
 
 export interface ModelIntent {
   keywords: string[];
   cpv: string[];
   naics: string[];
   coverage: Coverage[];
+  trade: string | null;
   reply: string | null;
 }
 
@@ -60,10 +61,14 @@ function parseIntent(text: string): ModelIntent | null {
       cpv?: unknown;
       naics?: unknown;
       coverage?: unknown;
+      trade?: unknown;
       reply?: unknown;
     };
     const reply = typeof parsed.reply === "string" ? parsed.reply.trim().slice(0, 400) : null;
+    const trade =
+      typeof parsed.trade === "string" && /^[A-Za-z0-9][A-Za-z0-9 &/-]{1,39}$/.test(parsed.trade.trim()) ? parsed.trade.trim() : null;
     return {
+      trade,
       keywords: sanitizeKeywords(parsed.keywords),
       cpv: sanitizeCodes(parsed.cpv, /^\d{8}$/),
       naics: sanitizeCodes(parsed.naics, /^\d{6}$/),
@@ -75,7 +80,8 @@ function parseIntent(text: string): ModelIntent | null {
   }
 }
 
-const SYSTEM = "JSON only. keys: keywords, cpv, naics, coverage[{country,region}], reply. reply under 140 chars, no URLs, no prices. country is US, GB, AU, EU, or ISO.";
+const SYSTEM =
+  "JSON only. keys: trade, keywords, cpv, naics, coverage[{country,region}], reply. trade is the work in 1-4 words, keep acronyms uppercase (IT, HVAC). Put a place in coverage, never in trade or keywords. 'It projects Lithuania' -> trade 'IT projects', coverage [{country:'LT'}]. country is US, GB, AU, EU, or the ISO code. reply under 140 chars, no URLs, no prices.";
 
 /**
  * One Nebius call on the hot path: intent extraction and the reply sentence together.

@@ -17,6 +17,7 @@ function asTender(row: Record<string, unknown>): Tender | null {
     row.source === "find-a-tender" ||
     row.source === "contracts-finder" ||
     row.source === "ted" ||
+    row.source === "cvpis" ||
     row.source === "austender"
       ? row.source
       : "sam.gov";
@@ -123,6 +124,7 @@ export class TenderKiteSource implements TenderSource {
       sourceRaw === "find-a-tender" ||
       sourceRaw === "contracts-finder" ||
       sourceRaw === "ted" ||
+      sourceRaw === "cvpis" ||
       sourceRaw === "austender"
         ? sourceRaw
         : "sam.gov";

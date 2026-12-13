@@ -30,6 +30,14 @@ export function askRegion(summary: string): string {
   return `Got it — ${summary}. Which countries or regions do you cover?\n\nExample: Texas, or UK.`;
 }
 
+export function askRegionAgain(summary: string): string {
+  return `I didn't catch the place for ${summary}. Which country or region? Example: Lithuania, UK, Texas, or EU.`;
+}
+
+export function askWorkIn(coverage: Coverage[]): string {
+  return `Got it — ${coverageLabel(coverage)}. What kind of work should I look for there?\n\nExample: IT services.`;
+}
+
 export function paused(): string {
   return "Paused. I won't text new tenders. Text START when you want them again.";
 }
