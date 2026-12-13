@@ -97,6 +97,7 @@ export function createApp(options: AppOptions): Hono {
       tenders: { source: options.source.name, open, error: tenderError },
       llm,
       webhook: options.config.linqWebhookSecret ? "configured" : "unconfigured",
+      telemetry: options.config.msProjectId && options.config.msIngestKey ? "enabled" : "disabled",
       time: new Date().toISOString(),
     });
   });
