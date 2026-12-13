@@ -1,0 +1,26 @@
+{
+  "name": "tenderping",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --experimental-strip-types src/index.ts",
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --experimental-strip-types src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "fixture": "node --disable-warning=ExperimentalWarning --experimental-strip-types scripts/build-fixture.ts",
+    "simulate": "node --disable-warning=ExperimentalWarning --experimental-strip-types scripts/simulate.ts",
+    "test:nebius": "node --disable-warning=ExperimentalWarning --experimental-strip-types nebius-open/ts/smoke.test.ts",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test test/*.test.ts && node --disable-warning=ExperimentalWarning --experimental-strip-types nebius-open/ts/smoke.test.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.6",
+    "hono": "^4.10.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "typescript": "^5.9.3"
+  }
+}

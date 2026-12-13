@@ -1,0 +1,5396 @@
+[
+  {
+    "id": "sample-001",
+    "title": "Commercial cleaning for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-01-08",
+    "url": "https://sam.gov/opp/sample-001/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-002",
+    "title": "Commercial cleaning for City of Austin Purchasing",
+    "buyer": "City of Austin Purchasing",
+    "description": "City of Austin Purchasing is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 125250,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-09",
+    "url": "https://sam.gov/opp/sample-002/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-003",
+    "title": "Commercial cleaning for Texas Facilities Commission",
+    "buyer": "Texas Facilities Commission",
+    "description": "Texas Facilities Commission is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 260500,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-10",
+    "url": "https://sam.gov/opp/sample-003/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-004",
+    "title": "Commercial cleaning for Dallas ISD Procurement",
+    "buyer": "Dallas ISD Procurement",
+    "description": "Dallas ISD Procurement is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 740750,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-11",
+    "url": "https://sam.gov/opp/sample-004/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-005",
+    "title": "Commercial cleaning for City of Houston General Services",
+    "buyer": "City of Houston General Services",
+    "description": "City of Houston General Services is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1501000,
+    "valueCurrency": "USD",
+    "deadline": "2027-05-12",
+    "url": "https://sam.gov/opp/sample-005/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-006",
+    "title": "Commercial cleaning for Travis County Purchasing",
+    "buyer": "Travis County Purchasing",
+    "description": "Travis County Purchasing is buying commercial cleaning in Texas. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 49250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-13",
+    "url": "https://sam.gov/opp/sample-006/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-007",
+    "title": "Commercial cleaning for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying commercial cleaning in California. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 126500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-14",
+    "url": "https://sam.gov/opp/sample-007/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-008",
+    "title": "Commercial cleaning for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying commercial cleaning in New York. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-02-15",
+    "url": "https://sam.gov/opp/sample-008/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-009",
+    "title": "Commercial cleaning for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying commercial cleaning in Florida. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 742000,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-16",
+    "url": "https://sam.gov/opp/sample-009/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-010",
+    "title": "Commercial cleaning for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying commercial cleaning in Illinois. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1502250,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-17",
+    "url": "https://sam.gov/opp/sample-010/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-011",
+    "title": "Commercial cleaning for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 50500,
+    "valueCurrency": "USD",
+    "deadline": "2027-05-18",
+    "url": "https://sam.gov/opp/sample-011/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-012",
+    "title": "Commercial cleaning for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying commercial cleaning in England. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 127750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-06-19",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-012",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-013",
+    "title": "Commercial cleaning for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying commercial cleaning in Scotland. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 263000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-20",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-013",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-014",
+    "title": "Commercial cleaning for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying commercial cleaning in London. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 743250,
+    "valueCurrency": "GBP",
+    "deadline": "2026-09-01",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-014",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "closed",
+    "source": "contracts-finder",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-015",
+    "title": "Commercial cleaning for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying commercial cleaning in Wales. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-03-22",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-015",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-016",
+    "title": "Commercial cleaning for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying commercial cleaning in Northern Ireland. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 51750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-23",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-016",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-017",
+    "title": "Commercial cleaning for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 129000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-24",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-017",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-018",
+    "title": "Commercial cleaning for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 264250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-25",
+    "url": "https://ted.europa.eu/en/notice/sample-018",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-019",
+    "title": "Commercial cleaning for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 744500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-01-08",
+    "url": "https://ted.europa.eu/en/notice/sample-019",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-020",
+    "title": "Commercial cleaning for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1504750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-09",
+    "url": "https://ted.europa.eu/en/notice/sample-020",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-021",
+    "title": "Commercial cleaning for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 53000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-10",
+    "url": "https://ted.europa.eu/en/notice/sample-021",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-022",
+    "title": "Commercial cleaning for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-04-11",
+    "url": "https://ted.europa.eu/en/notice/sample-022",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-023",
+    "title": "Commercial cleaning for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying commercial cleaning in Nationwide. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 265500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-12",
+    "url": "https://ted.europa.eu/en/notice/sample-023",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-024",
+    "title": "Commercial cleaning for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying commercial cleaning in New South Wales. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 745750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-06-13",
+    "url": "https://www.tenders.gov.au/atm/sample-024",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-025",
+    "title": "Commercial cleaning for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying commercial cleaning in Victoria. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1506000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-01-14",
+    "url": "https://www.tenders.gov.au/atm/sample-025",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-026",
+    "title": "Commercial cleaning for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying commercial cleaning in Queensland. Keywords: cleaning, janitorial, custodial. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 54250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-02-15",
+    "url": "https://www.tenders.gov.au/atm/sample-026",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "90910000"
+    ],
+    "naics": [
+      "561720"
+    ],
+    "keywords": [
+      "cleaning",
+      "janitorial",
+      "custodial"
+    ],
+    "publishedAt": "2026-12-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-027",
+    "title": "IT support for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying it support in Texas. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 131500,
+    "valueCurrency": "USD",
+    "deadline": "2026-09-01",
+    "url": "https://sam.gov/opp/sample-027/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "closed",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-028",
+    "title": "IT support for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying it support in California. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 266750,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-17",
+    "url": "https://sam.gov/opp/sample-028/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-029",
+    "title": "IT support for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying it support in New York. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-05-18",
+    "url": "https://sam.gov/opp/sample-029/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-030",
+    "title": "IT support for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying it support in Florida. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1507250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-19",
+    "url": "https://sam.gov/opp/sample-030/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-031",
+    "title": "IT support for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying it support in Illinois. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 55500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-20",
+    "url": "https://sam.gov/opp/sample-031/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-032",
+    "title": "IT support for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 132750,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-21",
+    "url": "https://sam.gov/opp/sample-032/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-033",
+    "title": "IT support for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying it support in England. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 268000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-03-22",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-033",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-034",
+    "title": "IT support for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying it support in Scotland. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 748250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-23",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-034",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-035",
+    "title": "IT support for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying it support in London. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1508500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-24",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-035",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-036",
+    "title": "IT support for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying it support in Wales. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-06-25",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-036",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-037",
+    "title": "IT support for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying it support in Northern Ireland. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 134000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-08",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-037",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-038",
+    "title": "IT support for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 269250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-09",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-038",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-039",
+    "title": "IT support for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 749500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-10",
+    "url": "https://ted.europa.eu/en/notice/sample-039",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-040",
+    "title": "IT support for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1509750,
+    "valueCurrency": "EUR",
+    "deadline": "2026-09-01",
+    "url": "https://ted.europa.eu/en/notice/sample-040",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "closed",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-041",
+    "title": "IT support for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 58000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-12",
+    "url": "https://ted.europa.eu/en/notice/sample-041",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-042",
+    "title": "IT support for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 135250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-13",
+    "url": "https://ted.europa.eu/en/notice/sample-042",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-043",
+    "title": "IT support for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-01-14",
+    "url": "https://ted.europa.eu/en/notice/sample-043",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-044",
+    "title": "IT support for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying it support in Nationwide. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 750750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-15",
+    "url": "https://ted.europa.eu/en/notice/sample-044",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-045",
+    "title": "IT support for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying it support in New South Wales. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1511000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-03-16",
+    "url": "https://www.tenders.gov.au/atm/sample-045",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-046",
+    "title": "IT support for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying it support in Victoria. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 59250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-04-17",
+    "url": "https://www.tenders.gov.au/atm/sample-046",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-12-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-047",
+    "title": "IT support for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying it support in Queensland. Keywords: software, cyber, ict, helpdesk, it. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 136500,
+    "valueCurrency": "AUD",
+    "deadline": "2027-05-18",
+    "url": "https://www.tenders.gov.au/atm/sample-047",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "72000000"
+    ],
+    "naics": [
+      "541512"
+    ],
+    "keywords": [
+      "software",
+      "cyber",
+      "ict",
+      "helpdesk",
+      "it"
+    ],
+    "publishedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-048",
+    "title": "Building works for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying building works in Texas. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 271750,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-19",
+    "url": "https://sam.gov/opp/sample-048/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-049",
+    "title": "Building works for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying building works in California. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 752000,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-20",
+    "url": "https://sam.gov/opp/sample-049/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-050",
+    "title": "Building works for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying building works in New York. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-02-21",
+    "url": "https://sam.gov/opp/sample-050/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-051",
+    "title": "Building works for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying building works in Florida. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 60500,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-22",
+    "url": "https://sam.gov/opp/sample-051/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-052",
+    "title": "Building works for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying building works in Illinois. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 137750,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-23",
+    "url": "https://sam.gov/opp/sample-052/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-053",
+    "title": "Building works for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 273000,
+    "valueCurrency": "USD",
+    "deadline": "2026-09-01",
+    "url": "https://sam.gov/opp/sample-053/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "closed",
+    "source": "sam.gov",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-054",
+    "title": "Building works for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying building works in England. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 753250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-06-25",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-054",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-055",
+    "title": "Building works for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying building works in Scotland. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1513500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-08",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-055",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-056",
+    "title": "Building works for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying building works in London. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 61750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-09",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-056",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-057",
+    "title": "Building works for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying building works in Wales. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-03-10",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-057",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-058",
+    "title": "Building works for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying building works in Northern Ireland. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 274250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-11",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-058",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-059",
+    "title": "Building works for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 754500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-12",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-059",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-060",
+    "title": "Building works for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1514750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-13",
+    "url": "https://ted.europa.eu/en/notice/sample-060",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-061",
+    "title": "Building works for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 63000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-01-14",
+    "url": "https://ted.europa.eu/en/notice/sample-061",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-062",
+    "title": "Building works for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 140250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-15",
+    "url": "https://ted.europa.eu/en/notice/sample-062",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-063",
+    "title": "Building works for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 275500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-16",
+    "url": "https://ted.europa.eu/en/notice/sample-063",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-064",
+    "title": "Building works for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-04-17",
+    "url": "https://ted.europa.eu/en/notice/sample-064",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-065",
+    "title": "Building works for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying building works in Nationwide. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1516000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-18",
+    "url": "https://ted.europa.eu/en/notice/sample-065",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-066",
+    "title": "Building works for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying building works in New South Wales. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 64250,
+    "valueCurrency": "AUD",
+    "deadline": "2026-09-01",
+    "url": "https://www.tenders.gov.au/atm/sample-066",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "closed",
+    "source": "austender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-067",
+    "title": "Building works for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying building works in Victoria. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 141500,
+    "valueCurrency": "AUD",
+    "deadline": "2027-01-20",
+    "url": "https://www.tenders.gov.au/atm/sample-067",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-11-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-068",
+    "title": "Building works for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying building works in Queensland. Keywords: construction, refurbishment, building. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 276750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-02-21",
+    "url": "https://www.tenders.gov.au/atm/sample-068",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "45000000"
+    ],
+    "naics": [
+      "236220"
+    ],
+    "keywords": [
+      "construction",
+      "refurbishment",
+      "building"
+    ],
+    "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-069",
+    "title": "Security guarding for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying security guarding in Texas. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 757000,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-22",
+    "url": "https://sam.gov/opp/sample-069/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-070",
+    "title": "Security guarding for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying security guarding in California. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1517250,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-23",
+    "url": "https://sam.gov/opp/sample-070/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-071",
+    "title": "Security guarding for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying security guarding in New York. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-05-24",
+    "url": "https://sam.gov/opp/sample-071/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-072",
+    "title": "Security guarding for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying security guarding in Florida. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 142750,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-25",
+    "url": "https://sam.gov/opp/sample-072/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-073",
+    "title": "Security guarding for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying security guarding in Illinois. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 278000,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-08",
+    "url": "https://sam.gov/opp/sample-073/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-074",
+    "title": "Security guarding for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 758250,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-09",
+    "url": "https://sam.gov/opp/sample-074/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-075",
+    "title": "Security guarding for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying security guarding in England. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1518500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-03-10",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-075",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-076",
+    "title": "Security guarding for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying security guarding in Scotland. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 66750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-11",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-076",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-077",
+    "title": "Security guarding for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying security guarding in London. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 144000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-12",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-077",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-078",
+    "title": "Security guarding for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying security guarding in Wales. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-06-13",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-078",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-079",
+    "title": "Security guarding for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying security guarding in Northern Ireland. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 759500,
+    "valueCurrency": "GBP",
+    "deadline": "2026-09-01",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-079",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "closed",
+    "source": "find-a-tender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-080",
+    "title": "Security guarding for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1519750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-15",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-080",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-081",
+    "title": "Security guarding for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 68000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-16",
+    "url": "https://ted.europa.eu/en/notice/sample-081",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-082",
+    "title": "Security guarding for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 145250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-04-17",
+    "url": "https://ted.europa.eu/en/notice/sample-082",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-083",
+    "title": "Security guarding for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 280500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-18",
+    "url": "https://ted.europa.eu/en/notice/sample-083",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-084",
+    "title": "Security guarding for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 760750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-19",
+    "url": "https://ted.europa.eu/en/notice/sample-084",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-085",
+    "title": "Security guarding for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-01-20",
+    "url": "https://ted.europa.eu/en/notice/sample-085",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-086",
+    "title": "Security guarding for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying security guarding in Nationwide. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 69250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-21",
+    "url": "https://ted.europa.eu/en/notice/sample-086",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-087",
+    "title": "Security guarding for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying security guarding in New South Wales. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 146500,
+    "valueCurrency": "AUD",
+    "deadline": "2027-03-22",
+    "url": "https://www.tenders.gov.au/atm/sample-087",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-088",
+    "title": "Security guarding for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying security guarding in Victoria. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 281750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-04-23",
+    "url": "https://www.tenders.gov.au/atm/sample-088",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-089",
+    "title": "Security guarding for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying security guarding in Queensland. Keywords: security, guarding. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 762000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-05-24",
+    "url": "https://www.tenders.gov.au/atm/sample-089",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "79710000"
+    ],
+    "naics": [
+      "561612"
+    ],
+    "keywords": [
+      "security",
+      "guarding"
+    ],
+    "publishedAt": "2026-11-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-090",
+    "title": "Medical supplies for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying medical supplies in Texas. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1522250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-25",
+    "url": "https://sam.gov/opp/sample-090/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-091",
+    "title": "Medical supplies for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying medical supplies in California. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 70500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-08",
+    "url": "https://sam.gov/opp/sample-091/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-092",
+    "title": "Medical supplies for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying medical supplies in New York. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2026-09-01",
+    "url": "https://sam.gov/opp/sample-092/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "closed",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-093",
+    "title": "Medical supplies for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying medical supplies in Florida. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 283000,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-10",
+    "url": "https://sam.gov/opp/sample-093/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-094",
+    "title": "Medical supplies for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying medical supplies in Illinois. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 763250,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-11",
+    "url": "https://sam.gov/opp/sample-094/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-095",
+    "title": "Medical supplies for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1523500,
+    "valueCurrency": "USD",
+    "deadline": "2027-05-12",
+    "url": "https://sam.gov/opp/sample-095/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-096",
+    "title": "Medical supplies for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying medical supplies in England. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 71750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-06-13",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-096",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-097",
+    "title": "Medical supplies for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying medical supplies in Scotland. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 149000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-14",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-097",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-098",
+    "title": "Medical supplies for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying medical supplies in London. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 284250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-15",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-098",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-099",
+    "title": "Medical supplies for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying medical supplies in Wales. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-03-16",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-099",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-100",
+    "title": "Medical supplies for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying medical supplies in Northern Ireland. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1524750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-17",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-100",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-101",
+    "title": "Medical supplies for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 73000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-18",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-101",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-102",
+    "title": "Medical supplies for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 150250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-19",
+    "url": "https://ted.europa.eu/en/notice/sample-102",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-103",
+    "title": "Medical supplies for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 285500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-01-20",
+    "url": "https://ted.europa.eu/en/notice/sample-103",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-104",
+    "title": "Medical supplies for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 765750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-21",
+    "url": "https://ted.europa.eu/en/notice/sample-104",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-105",
+    "title": "Medical supplies for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1526000,
+    "valueCurrency": "EUR",
+    "deadline": "2026-09-01",
+    "url": "https://ted.europa.eu/en/notice/sample-105",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "closed",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-106",
+    "title": "Medical supplies for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-04-23",
+    "url": "https://ted.europa.eu/en/notice/sample-106",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-107",
+    "title": "Medical supplies for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying medical supplies in Nationwide. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 151500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-24",
+    "url": "https://ted.europa.eu/en/notice/sample-107",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-108",
+    "title": "Medical supplies for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying medical supplies in New South Wales. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 286750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-06-25",
+    "url": "https://www.tenders.gov.au/atm/sample-108",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-109",
+    "title": "Medical supplies for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying medical supplies in Victoria. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 767000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-01-08",
+    "url": "https://www.tenders.gov.au/atm/sample-109",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-110",
+    "title": "Medical supplies for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying medical supplies in Queensland. Keywords: medical, clinical, healthcare. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1527250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-02-09",
+    "url": "https://www.tenders.gov.au/atm/sample-110",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "33100000"
+    ],
+    "naics": [
+      "339112"
+    ],
+    "keywords": [
+      "medical",
+      "clinical",
+      "healthcare"
+    ],
+    "publishedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-111",
+    "title": "Grounds maintenance for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying grounds maintenance in Texas. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 75500,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-10",
+    "url": "https://sam.gov/opp/sample-111/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-112",
+    "title": "Grounds maintenance for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying grounds maintenance in California. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 152750,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-11",
+    "url": "https://sam.gov/opp/sample-112/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-113",
+    "title": "Grounds maintenance for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying grounds maintenance in New York. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-05-12",
+    "url": "https://sam.gov/opp/sample-113/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-114",
+    "title": "Grounds maintenance for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying grounds maintenance in Florida. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 768250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-13",
+    "url": "https://sam.gov/opp/sample-114/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-115",
+    "title": "Grounds maintenance for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying grounds maintenance in Illinois. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1528500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-14",
+    "url": "https://sam.gov/opp/sample-115/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-116",
+    "title": "Grounds maintenance for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 76750,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-15",
+    "url": "https://sam.gov/opp/sample-116/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-117",
+    "title": "Grounds maintenance for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying grounds maintenance in England. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 154000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-03-16",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-117",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-118",
+    "title": "Grounds maintenance for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying grounds maintenance in Scotland. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 289250,
+    "valueCurrency": "GBP",
+    "deadline": "2026-09-01",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-118",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "closed",
+    "source": "contracts-finder",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-119",
+    "title": "Grounds maintenance for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying grounds maintenance in London. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 769500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-18",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-119",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-120",
+    "title": "Grounds maintenance for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying grounds maintenance in Wales. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-06-19",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-120",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-121",
+    "title": "Grounds maintenance for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying grounds maintenance in Northern Ireland. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 78000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-20",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-121",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-122",
+    "title": "Grounds maintenance for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 155250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-21",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-122",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-123",
+    "title": "Grounds maintenance for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 290500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-22",
+    "url": "https://ted.europa.eu/en/notice/sample-123",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-124",
+    "title": "Grounds maintenance for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 770750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-04-23",
+    "url": "https://ted.europa.eu/en/notice/sample-124",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-125",
+    "title": "Grounds maintenance for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1531000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-24",
+    "url": "https://ted.europa.eu/en/notice/sample-125",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-126",
+    "title": "Grounds maintenance for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 79250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-25",
+    "url": "https://ted.europa.eu/en/notice/sample-126",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-127",
+    "title": "Grounds maintenance for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-01-08",
+    "url": "https://ted.europa.eu/en/notice/sample-127",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-128",
+    "title": "Grounds maintenance for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying grounds maintenance in Nationwide. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 291750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-09",
+    "url": "https://ted.europa.eu/en/notice/sample-128",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-129",
+    "title": "Grounds maintenance for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying grounds maintenance in New South Wales. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 772000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-03-10",
+    "url": "https://www.tenders.gov.au/atm/sample-129",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-130",
+    "title": "Grounds maintenance for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying grounds maintenance in Victoria. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1532250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-04-11",
+    "url": "https://www.tenders.gov.au/atm/sample-130",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-12-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-131",
+    "title": "Grounds maintenance for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying grounds maintenance in Queensland. Keywords: landscaping, grounds, horticulture. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 80500,
+    "valueCurrency": "AUD",
+    "deadline": "2026-09-01",
+    "url": "https://www.tenders.gov.au/atm/sample-131",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "closed",
+    "source": "austender",
+    "cpv": [
+      "77310000"
+    ],
+    "naics": [
+      "561730"
+    ],
+    "keywords": [
+      "landscaping",
+      "grounds",
+      "horticulture"
+    ],
+    "publishedAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-132",
+    "title": "Freight services for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying freight services in Texas. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 157750,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-13",
+    "url": "https://sam.gov/opp/sample-132/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-133",
+    "title": "Freight services for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying freight services in California. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 293000,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-14",
+    "url": "https://sam.gov/opp/sample-133/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-134",
+    "title": "Freight services for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying freight services in New York. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-02-15",
+    "url": "https://sam.gov/opp/sample-134/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-135",
+    "title": "Freight services for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying freight services in Florida. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1533500,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-16",
+    "url": "https://sam.gov/opp/sample-135/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-136",
+    "title": "Freight services for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying freight services in Illinois. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 81750,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-17",
+    "url": "https://sam.gov/opp/sample-136/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-137",
+    "title": "Freight services for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 159000,
+    "valueCurrency": "USD",
+    "deadline": "2027-05-18",
+    "url": "https://sam.gov/opp/sample-137/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-138",
+    "title": "Freight services for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying freight services in England. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 294250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-06-19",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-138",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-139",
+    "title": "Freight services for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying freight services in Scotland. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 774500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-20",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-139",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-140",
+    "title": "Freight services for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying freight services in London. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1534750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-21",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-140",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-141",
+    "title": "Freight services for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying freight services in Wales. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-03-22",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-141",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-142",
+    "title": "Freight services for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying freight services in Northern Ireland. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 160250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-23",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-142",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-143",
+    "title": "Freight services for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 295500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-24",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-143",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-144",
+    "title": "Freight services for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 775750,
+    "valueCurrency": "EUR",
+    "deadline": "2026-09-01",
+    "url": "https://ted.europa.eu/en/notice/sample-144",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "closed",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-145",
+    "title": "Freight services for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1536000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-01-08",
+    "url": "https://ted.europa.eu/en/notice/sample-145",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-146",
+    "title": "Freight services for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 84250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-09",
+    "url": "https://ted.europa.eu/en/notice/sample-146",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-147",
+    "title": "Freight services for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 161500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-10",
+    "url": "https://ted.europa.eu/en/notice/sample-147",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-148",
+    "title": "Freight services for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-04-11",
+    "url": "https://ted.europa.eu/en/notice/sample-148",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-149",
+    "title": "Freight services for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying freight services in Nationwide. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 777000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-12",
+    "url": "https://ted.europa.eu/en/notice/sample-149",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-150",
+    "title": "Freight services for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying freight services in New South Wales. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1537250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-06-13",
+    "url": "https://www.tenders.gov.au/atm/sample-150",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-151",
+    "title": "Freight services for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying freight services in Victoria. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 85500,
+    "valueCurrency": "AUD",
+    "deadline": "2027-01-14",
+    "url": "https://www.tenders.gov.au/atm/sample-151",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-11-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-152",
+    "title": "Freight services for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying freight services in Queensland. Keywords: freight, haulage, transport. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 162750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-02-15",
+    "url": "https://www.tenders.gov.au/atm/sample-152",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "60000000"
+    ],
+    "naics": [
+      "484110"
+    ],
+    "keywords": [
+      "freight",
+      "haulage",
+      "transport"
+    ],
+    "publishedAt": "2026-12-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-153",
+    "title": "Catering for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying catering in Texas. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 298000,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-16",
+    "url": "https://sam.gov/opp/sample-153/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-154",
+    "title": "Catering for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying catering in California. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 778250,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-17",
+    "url": "https://sam.gov/opp/sample-154/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-155",
+    "title": "Catering for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying catering in New York. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-05-18",
+    "url": "https://sam.gov/opp/sample-155/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-156",
+    "title": "Catering for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying catering in Florida. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 86750,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-19",
+    "url": "https://sam.gov/opp/sample-156/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-157",
+    "title": "Catering for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying catering in Illinois. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 164000,
+    "valueCurrency": "USD",
+    "deadline": "2026-09-01",
+    "url": "https://sam.gov/opp/sample-157/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "closed",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-158",
+    "title": "Catering for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 299250,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-21",
+    "url": "https://sam.gov/opp/sample-158/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-159",
+    "title": "Catering for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying catering in England. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 779500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-03-22",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-159",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-160",
+    "title": "Catering for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying catering in Scotland. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1539750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-23",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-160",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-161",
+    "title": "Catering for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying catering in London. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 88000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-24",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-161",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-162",
+    "title": "Catering for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying catering in Wales. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-06-25",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-162",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-163",
+    "title": "Catering for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying catering in Northern Ireland. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 300500,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-08",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-163",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-164",
+    "title": "Catering for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 780750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-09",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-164",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-165",
+    "title": "Catering for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1541000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-10",
+    "url": "https://ted.europa.eu/en/notice/sample-165",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-166",
+    "title": "Catering for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 89250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-04-11",
+    "url": "https://ted.europa.eu/en/notice/sample-166",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-167",
+    "title": "Catering for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 166500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-12",
+    "url": "https://ted.europa.eu/en/notice/sample-167",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-168",
+    "title": "Catering for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 301750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-13",
+    "url": "https://ted.europa.eu/en/notice/sample-168",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-169",
+    "title": "Catering for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-01-14",
+    "url": "https://ted.europa.eu/en/notice/sample-169",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-170",
+    "title": "Catering for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying catering in Nationwide. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1542250,
+    "valueCurrency": "EUR",
+    "deadline": "2026-09-01",
+    "url": "https://ted.europa.eu/en/notice/sample-170",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "closed",
+    "source": "ted",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-171",
+    "title": "Catering for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying catering in New South Wales. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 90500,
+    "valueCurrency": "AUD",
+    "deadline": "2027-03-16",
+    "url": "https://www.tenders.gov.au/atm/sample-171",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-172",
+    "title": "Catering for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying catering in Victoria. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 167750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-04-17",
+    "url": "https://www.tenders.gov.au/atm/sample-172",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-173",
+    "title": "Catering for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying catering in Queensland. Keywords: catering, canteen, meals. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 303000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-05-18",
+    "url": "https://www.tenders.gov.au/atm/sample-173",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "55520000"
+    ],
+    "naics": [
+      "722310"
+    ],
+    "keywords": [
+      "catering",
+      "canteen",
+      "meals"
+    ],
+    "publishedAt": "2026-11-11T09:00:00.000Z"
+  },
+  {
+    "id": "sample-174",
+    "title": "Electrical maintenance for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying electrical maintenance in Texas. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 783250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-19",
+    "url": "https://sam.gov/opp/sample-174/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-12T09:00:00.000Z"
+  },
+  {
+    "id": "sample-175",
+    "title": "Electrical maintenance for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying electrical maintenance in California. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1543500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-20",
+    "url": "https://sam.gov/opp/sample-175/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-13T09:00:00.000Z"
+  },
+  {
+    "id": "sample-176",
+    "title": "Electrical maintenance for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying electrical maintenance in New York. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-02-21",
+    "url": "https://sam.gov/opp/sample-176/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+    "id": "sample-177",
+    "title": "Electrical maintenance for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying electrical maintenance in Florida. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 169000,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-22",
+    "url": "https://sam.gov/opp/sample-177/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "sample-178",
+    "title": "Electrical maintenance for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying electrical maintenance in Illinois. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 304250,
+    "valueCurrency": "USD",
+    "deadline": "2027-04-23",
+    "url": "https://sam.gov/opp/sample-178/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-16T09:00:00.000Z"
+  },
+  {
+    "id": "sample-179",
+    "title": "Electrical maintenance for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 784500,
+    "valueCurrency": "USD",
+    "deadline": "2027-05-24",
+    "url": "https://sam.gov/opp/sample-179/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "sample-180",
+    "title": "Electrical maintenance for Ministry of Justice Estates",
+    "buyer": "Ministry of Justice Estates",
+    "description": "Ministry of Justice Estates is buying electrical maintenance in England. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1544750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-06-25",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-180",
+    "country": "GB",
+    "region": "England",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "sample-181",
+    "title": "Electrical maintenance for Scottish Government Procurement",
+    "buyer": "Scottish Government Procurement",
+    "description": "Scottish Government Procurement is buying electrical maintenance in Scotland. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 93000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-01-08",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-181",
+    "country": "GB",
+    "region": "Scotland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "sample-182",
+    "title": "Electrical maintenance for Transport for London",
+    "buyer": "Transport for London",
+    "description": "Transport for London is buying electrical maintenance in London. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 170250,
+    "valueCurrency": "GBP",
+    "deadline": "2027-02-09",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-182",
+    "country": "GB",
+    "region": "London",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "sample-183",
+    "title": "Electrical maintenance for Welsh Government Commercial",
+    "buyer": "Welsh Government Commercial",
+    "description": "Welsh Government Commercial is buying electrical maintenance in Wales. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2026-09-01",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-183",
+    "country": "GB",
+    "region": "Wales",
+    "bloc": "GB",
+    "status": "closed",
+    "source": "find-a-tender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "sample-184",
+    "title": "Electrical maintenance for Construction and Procurement Delivery",
+    "buyer": "Construction and Procurement Delivery",
+    "description": "Construction and Procurement Delivery is buying electrical maintenance in Northern Ireland. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 785750,
+    "valueCurrency": "GBP",
+    "deadline": "2027-04-11",
+    "url": "https://www.contractsfinder.service.gov.uk/notice/sample-184",
+    "country": "GB",
+    "region": "Northern Ireland",
+    "bloc": "GB",
+    "status": "open",
+    "source": "contracts-finder",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-22T09:00:00.000Z"
+  },
+  {
+    "id": "sample-185",
+    "title": "Electrical maintenance for Crown Commercial Service",
+    "buyer": "Crown Commercial Service",
+    "description": "Crown Commercial Service is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1546000,
+    "valueCurrency": "GBP",
+    "deadline": "2027-05-12",
+    "url": "https://www.find-tender.service.gov.uk/Notice/sample-185",
+    "country": "GB",
+    "region": "Nationwide",
+    "bloc": "GB",
+    "status": "open",
+    "source": "find-a-tender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "sample-186",
+    "title": "Electrical maintenance for Bundesamt für Bauwesen",
+    "buyer": "Bundesamt für Bauwesen",
+    "description": "Bundesamt für Bauwesen is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 94250,
+    "valueCurrency": "EUR",
+    "deadline": "2027-06-13",
+    "url": "https://ted.europa.eu/en/notice/sample-186",
+    "country": "DE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-24T09:00:00.000Z"
+  },
+  {
+    "id": "sample-187",
+    "title": "Electrical maintenance for UGAP",
+    "buyer": "UGAP",
+    "description": "UGAP is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 171500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-01-14",
+    "url": "https://ted.europa.eu/en/notice/sample-187",
+    "country": "FR",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "sample-188",
+    "title": "Electrical maintenance for Rijkswaterstaat",
+    "buyer": "Rijkswaterstaat",
+    "description": "Rijkswaterstaat is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 306750,
+    "valueCurrency": "EUR",
+    "deadline": "2027-02-15",
+    "url": "https://ted.europa.eu/en/notice/sample-188",
+    "country": "NL",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-26T09:00:00.000Z"
+  },
+  {
+    "id": "sample-189",
+    "title": "Electrical maintenance for Ayuntamiento de Madrid",
+    "buyer": "Ayuntamiento de Madrid",
+    "description": "Ayuntamiento de Madrid is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 787000,
+    "valueCurrency": "EUR",
+    "deadline": "2027-03-16",
+    "url": "https://ted.europa.eu/en/notice/sample-189",
+    "country": "ES",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "sample-190",
+    "title": "Electrical maintenance for Kammarkollegiet",
+    "buyer": "Kammarkollegiet",
+    "description": "Kammarkollegiet is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-04-17",
+    "url": "https://ted.europa.eu/en/notice/sample-190",
+    "country": "SE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "sample-191",
+    "title": "Electrical maintenance for Office of Government Procurement",
+    "buyer": "Office of Government Procurement",
+    "description": "Office of Government Procurement is buying electrical maintenance in Nationwide. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 95500,
+    "valueCurrency": "EUR",
+    "deadline": "2027-05-18",
+    "url": "https://ted.europa.eu/en/notice/sample-191",
+    "country": "IE",
+    "region": "Nationwide",
+    "bloc": "EU",
+    "status": "open",
+    "source": "ted",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-02T09:00:00.000Z"
+  },
+  {
+    "id": "sample-192",
+    "title": "Electrical maintenance for NSW Procurement",
+    "buyer": "NSW Procurement",
+    "description": "NSW Procurement is buying electrical maintenance in New South Wales. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 172750,
+    "valueCurrency": "AUD",
+    "deadline": "2027-06-19",
+    "url": "https://www.tenders.gov.au/atm/sample-192",
+    "country": "AU",
+    "region": "New South Wales",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "sample-193",
+    "title": "Electrical maintenance for Victorian Government Purchasing",
+    "buyer": "Victorian Government Purchasing",
+    "description": "Victorian Government Purchasing is buying electrical maintenance in Victoria. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 308000,
+    "valueCurrency": "AUD",
+    "deadline": "2027-01-20",
+    "url": "https://www.tenders.gov.au/atm/sample-193",
+    "country": "AU",
+    "region": "Victoria",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-11-04T09:00:00.000Z"
+  },
+  {
+    "id": "sample-194",
+    "title": "Electrical maintenance for Queensland Government Procurement",
+    "buyer": "Queensland Government Procurement",
+    "description": "Queensland Government Procurement is buying electrical maintenance in Queensland. Keywords: electrical, electrician. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 788250,
+    "valueCurrency": "AUD",
+    "deadline": "2027-02-21",
+    "url": "https://www.tenders.gov.au/atm/sample-194",
+    "country": "AU",
+    "region": "Queensland",
+    "bloc": "AU",
+    "status": "open",
+    "source": "austender",
+    "cpv": [
+      "45310000"
+    ],
+    "naics": [
+      "238210"
+    ],
+    "keywords": [
+      "electrical",
+      "electrician"
+    ],
+    "publishedAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "sample-195",
+    "title": "Management consulting for Harris County Facilities",
+    "buyer": "Harris County Facilities",
+    "description": "Harris County Facilities is buying management consulting in Texas. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1548500,
+    "valueCurrency": "USD",
+    "deadline": "2027-03-22",
+    "url": "https://sam.gov/opp/sample-195/view",
+    "country": "US",
+    "region": "Texas",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-11-06T09:00:00.000Z"
+  },
+  {
+    "id": "sample-196",
+    "title": "Management consulting for City of San Jose Finance",
+    "buyer": "City of San Jose Finance",
+    "description": "City of San Jose Finance is buying management consulting in California. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 96750,
+    "valueCurrency": "USD",
+    "deadline": "2026-09-01",
+    "url": "https://sam.gov/opp/sample-196/view",
+    "country": "US",
+    "region": "California",
+    "bloc": "US",
+    "status": "closed",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "sample-197",
+    "title": "Management consulting for NYC DCAS",
+    "buyer": "NYC DCAS",
+    "description": "NYC DCAS is buying management consulting in New York. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": null,
+    "valueCurrency": null,
+    "deadline": "2027-05-24",
+    "url": "https://sam.gov/opp/sample-197/view",
+    "country": "US",
+    "region": "New York",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-11-08T09:00:00.000Z"
+  },
+  {
+    "id": "sample-198",
+    "title": "Management consulting for City of Tampa Purchasing",
+    "buyer": "City of Tampa Purchasing",
+    "description": "City of Tampa Purchasing is buying management consulting in Florida. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 309250,
+    "valueCurrency": "USD",
+    "deadline": "2027-06-25",
+    "url": "https://sam.gov/opp/sample-198/view",
+    "country": "US",
+    "region": "Florida",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z"
+  },
+  {
+    "id": "sample-199",
+    "title": "Management consulting for City of Chicago Procurement",
+    "buyer": "City of Chicago Procurement",
+    "description": "City of Chicago Procurement is buying management consulting in Illinois. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 789500,
+    "valueCurrency": "USD",
+    "deadline": "2027-01-08",
+    "url": "https://sam.gov/opp/sample-199/view",
+    "country": "US",
+    "region": "Illinois",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "sample-200",
+    "title": "Management consulting for U.S. General Services Administration",
+    "buyer": "U.S. General Services Administration",
+    "description": "U.S. General Services Administration is buying management consulting in Nationwide. Keywords: consulting, advisory. Sample notice for TenderPing, not a live filing.",
+    "valueAmount": 1549750,
+    "valueCurrency": "USD",
+    "deadline": "2027-02-09",
+    "url": "https://sam.gov/opp/sample-200/view",
+    "country": "US",
+    "region": "Nationwide",
+    "bloc": "US",
+    "status": "open",
+    "source": "sam.gov",
+    "cpv": [
+      "79400000"
+    ],
+    "naics": [
+      "541611"
+    ],
+    "keywords": [
+      "consulting",
+      "advisory"
+    ],
+    "publishedAt": "2026-12-11T09:00:00.000Z"
+  }
+]
