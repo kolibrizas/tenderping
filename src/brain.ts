@@ -267,14 +267,14 @@ async function ask(deps: BrainDeps, user: StoredUser, text: string): Promise<Bra
     unseen,
   });
   const action: AskAction = mind.action || guessAction(text);
-  let lead = mind.text ? mind.text.slice(0, 320) : "";
   if (action === "answer") {
-    const fallback = `${watching(profile.summary, profile.coverage)}`;
-    return { replies: [lead || fallback], badge: mind.badge };
+    const lead = mind.text ? mind.text.slice(0, 320) : watching(profile.summary, profile.coverage);
+    return { replies: [lead], badge: mind.badge };
   }
+  // The tenders are listed from the data. The model's own sentence is not used here: it described them wrongly.
   const list = action === "show_more" ? showMore(deps, user) : showCurrent(deps, user);
-  if (!lead && /\b(old|older|earlier|expired|closed|past|previous)\b/i.test(text)) lead = EXPIRED_NOTE;
-  return { replies: lead ? [lead, ...list] : list, badge: mind.badge };
+  const lead = /\b(old|older|earlier|expired|closed|past|previous)\b/i.test(text) ? [EXPIRED_NOTE] : [];
+  return { replies: [...lead, ...list], badge: mind.badge };
 }
 
 function emptyProfile(user: StoredUser, tz: string, coverage: Profile["coverage"] = []): Profile {

@@ -81,7 +81,7 @@ test("the first matches are listed as real items with links, in at most 3 short 
 test("no matches means an honest empty reply, even if the model claims 3", async () => {
   const mock = await mockNebius(() => '{"trade":"websites","keywords":["websites"],"cpv":[],"naics":[],"coverage":[{"country":"LT"}],"reply":"3 open matches for websites in Lithuania."}');
   try {
-    const { say } = setup([web("x", "Road salt supply")], mock.env);
+    const { say } = setup([{ ...web("x", "Road salt supply"), cpv: ["14400000"] }], mock.env);
     await say("START");
     const all = (await say("Websites Lithuania")).join("\n");
     assert.doesNotMatch(all, /3 open matches/);
@@ -139,8 +139,7 @@ test("free-text questions list tenders through the model, with the profile as co
     const current = await say("So what are these 3?");
     assert.match(lastPrompt, /PROFILE: websites in Lithuania/);
     assert.match(lastPrompt, /MATCHES ALREADY SENT: 3/);
-    assert.match(current[0], /Those are the 3 matches I sent/);
-    assert.ok(current[0].length <= 320);
+    assert.match(current[0], /Your 3 current matches for websites in Lithuania/);
     assert.equal((current.join("\n").match(/detail\/(\w+)/g) || []).length, 3);
     const older = await say("What about old ones?");
     assert.match(older[0], /only keep open tenders/);
